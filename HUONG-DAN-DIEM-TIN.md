@@ -17,7 +17,9 @@ Không đưa lên: tab "Báo cáo đánh giá", thanh đánh giá sao và ghi ch
 - Không lặp tin đã đăng ở các ngày trước; chỉ nhắc lại khi có diễn biến mới.
 - Mỗi mục 1–2 tin; mỗi tin có tiêu đề tiếng Anh, hai cột tiếng Anh và tiếng Việt cùng nội dung, ô số liệu, và hộp "Giải thích nhanh" khi cần.
 - Mục "Kiến thức tài chính doanh nghiệp" theo lịch giáo trình (Thứ Ba/Năm/Bảy); ngày khác bỏ mục này.
-- Nếu không tìm đủ tin xác minh được, không đăng ngày đó và báo lại.
+- Nếu một mục không có tin xác minh được (kể cả khi bị hệ thống an toàn của model chặn), vẫn đăng các mục còn lại và ghi rõ mục thiếu trong PR. Chỉ bỏ cả ngày khi có ít hơn 3 mục có tin.
+- Không đưa tin chỉ dựa trên trang có thể do máy viết (Scienmag, Quantum Zeitgeist…) mà chưa đối chiếu với bài gốc hoặc thông cáo chính thức.
+- Tin dạng "dự kiến" (trước một cuộc họp, một quyết định) chỉ đưa khi kết quả chưa có; nếu đã có kết quả thì viết theo kết quả.
 
 ## Cách chuyển
 
@@ -29,7 +31,9 @@ Bỏ `--date` để chuyển mọi bản chưa có trên web. Tệp đã có s�
 
 ## Quy trình đăng
 
-Tạo nhánh `diem-tin/YYYY-MM-DD`, viết bản tin, chạy lệnh trên, kiểm tra `npx quartz build`, rồi mở Pull Request để anh Dam duyệt. Không push thẳng lên `main`.
+Tạo nhánh `diem-tin/YYYY-MM-DD`, viết bản tin, chạy lệnh trên, kiểm tra `npx quartz build`, rồi mở Pull Request. Khi build thành công và PR chỉ đụng tới `content/diem-tin/`, tác vụ tự merge PR để bản tin lên web ngay (Cloudflare tự đăng khi `main` thay đổi). Không push thẳng lên `main`. PR vẫn là bản ghi để anh Dam xem lại và hoàn tác nếu cần.
+
+Lỗi "Workers Builds" trên các nhánh PR là bản xem trước của Cloudflare, không chặn việc merge; trang thật được dựng lại từ `main`.
 
 ## Định dạng file
 

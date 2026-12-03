@@ -1,0 +1,27 @@
+#dz-duyet { --dzd-line: var(--lightgray); font-size: 0.95rem; }
+#dz-duyet .dzd-note { color: var(--darkgray); font-size: 0.9rem; }
+#dz-duyet .dzd-login { display: flex; flex-direction: column; gap: 0.6rem; max-width: 26rem; }
+#dz-duyet .dzd-input { width: 100%; box-sizing: border-box; padding: 0.5rem 0.6rem; border: 1px solid var(--dzd-line); border-radius: 6px; background: var(--light); color: var(--dark); font: inherit; }
+#dz-duyet .dzd-btn { padding: 0.4rem 0.9rem; border: 1px solid var(--dzd-line); border-radius: 6px; background: var(--light); color: var(--dark); font: inherit; cursor: pointer; }
+#dz-duyet .dzd-btn:hover { border-color: var(--secondary); }
+#dz-duyet .dzd-primary, #dz-duyet .dzd-ok { background: var(--secondary); border-color: var(--secondary); color: var(--light); }
+#dz-duyet .dzd-no { color: var(--tertiary); border-color: var(--tertiary); }
+#dz-duyet .dzd-link { background: none; border: 0; color: var(--secondary); cursor: pointer; font: inherit; padding: 0; }
+#dz-duyet .dzd-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 1rem; }
+#dz-duyet .dzd-tabs { display: flex; gap: 0.3rem; flex-wrap: wrap; }
+#dz-duyet .dzd-tab { padding: 0.3rem 0.8rem; border: 1px solid var(--dzd-line); border-radius: 999px; background: none; color: var(--darkgray); cursor: pointer; font: inherit; }
+#dz-duyet .dzd-tab.on { background: var(--highlight); color: var(--dark); border-color: var(--secondary); }
+#dz-duyet .dzd-who { color: var(--gray); font-size: 0.85rem; }
+#dz-duyet .dzd-card { border: 1px solid var(--dzd-line); border-radius: 8px; padding: 0.9rem 1rem; margin: 0 0 1rem; }
+#dz-duyet .dzd-card.dzd-done { opacity: 0.55; }
+#dz-duyet .dzd-card h3 { margin: 0.2rem 0 0.3rem; font-size: 1.05rem; }
+#dz-duyet .dzd-ma { color: var(--gray); font-size: 0.8rem; font-family: var(--codeFont); }
+#dz-duyet .dzd-meta { color: var(--darkgray); font-size: 0.85rem; }
+#dz-duyet .dzd-trich { margin: 0.6rem 0; padding: 0.2rem 0.8rem; border-left: 3px solid var(--secondary); color: var(--darkgray); font-style: italic; }
+#dz-duyet .dzd-tags { margin: 0.4rem 0; }
+#dz-duyet .dzd-chips { display: inline-flex; flex-wrap: wrap; gap: 0.3rem; margin-right: 0.4rem; }
+#dz-duyet .dzd-chip { font-size: 0.78rem; padding: 0.1rem 0.5rem; border-radius: 999px; background: var(--highlight); color: var(--darkgray); }
+#dz-duyet .dzd-chip.cde { color: var(--secondary); }
+#dz-duyet .dzd-ghichu { margin: 0.5rem 0; resize: vertical; }
+#dz-duyet .dzd-actions { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+#dz-duyet .dzd-status { color: var(--darkgray); font-size: 0.85rem; margin-left: 0.3rem; }

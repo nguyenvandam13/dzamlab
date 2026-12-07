@@ -4,6 +4,7 @@ import { CSSResourceToStyleElement, JSResourceToScriptElement } from "../util/re
 import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { unescapeHTML } from "../util/escape"
+import { buildJsonLd } from "./jsonld"
 
 export default (() => {
   const Head: QuartzComponent = ({
@@ -11,6 +12,7 @@ export default (() => {
     fileData,
     externalResources,
     ctx,
+    allFiles,
   }: QuartzComponentProps) => {
     const titleSuffix = cfg.pageTitleSuffix ?? ""
     const title =
@@ -33,6 +35,8 @@ export default (() => {
 
     const usesCustomOgImage = ctx.cfg.plugins.emitters.some((e) => e.name === "CustomOgImages")
     const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
+
+    const jsonLd = buildJsonLd(cfg, fileData, allFiles ?? [], description, usesCustomOgImage)
 
     const coreStylesheet = css[0]?.content
     const coreScript = js.find(
@@ -94,6 +98,12 @@ export default (() => {
         <script src={joinSegments(baseDir, "static/goi-kien-thuc.js")} data-persist="true" />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
+        {jsonLd && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+          />
+        )}
 
         {css.map((resource) => CSSResourceToStyleElement(resource, true))}
         {js

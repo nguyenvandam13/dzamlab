@@ -191,7 +191,7 @@
     sb.from("v_tin_seg").select("*").eq("seg", seg).order("ngay_thu_thap", { ascending: false }).order("ngay", { ascending: false }).limit(25).then(function (q) { veTin(tin, q); });
     Promise.all([
       sb.from("thau_tom_nam").select("*").eq("seg", seg).order("nam"),
-      sb.from("thau_tom_hang_nam").select("*").eq("seg", seg).order("nam", { ascending: false }).order("gia_tri_ty", { ascending: false }).limit(40),
+      sb.from("thau_tom_hang_nam").select("*").eq("seg", seg).gte("nam", new Date().getFullYear() - 1).order("nam", { ascending: false }).order("gia_tri_ty", { ascending: false }).limit(2000),
       sb.from("thau_tom_het_han").select("*").eq("seg", seg).gte("ngay_het_han_uoc", homNay()).lte("ngay_het_han_uoc", sauThang(6)).order("gia_tri_ty", { ascending: false }).limit(3000)
     ]).then(function (qs) { veThau(thau, qs); });
     sb.from("du_bao").select("*").eq("seg", seg).order("ky").then(function (q) { veDuBao(db, q); });

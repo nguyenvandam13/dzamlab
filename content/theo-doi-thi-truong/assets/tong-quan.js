@@ -1,6 +1,6 @@
 /* Tổng quan thị trường theo mảng – theo dõi thị trường xét nghiệm.
    Đọc thẳng từ Supabase (project dzamlab-thi-truong): view v_tong_quan_seg, v_tin_seg, v_tin_tuan_seg,
-   v_thau_*, v_diem_khung_moi, bảng diem_khung, du_bao. Khóa dưới đây là khóa công khai (publishable):
+   thau_tom_* (bảng thầu tính sẵn), v_diem_khung_moi, bảng diem_khung, du_bao. Khóa dưới đây là khóa công khai (publishable):
    quyền đọc/ghi do chính sách RLS quyết định, chỉ email trong bảng nguoi_duyet mới xem được. */
 (function () {
   "use strict";
@@ -47,6 +47,8 @@
     return Number(x).toLocaleString("vi-VN", { maximumFractionDigits: d == null ? 0 : d, minimumFractionDigits: 0 });
   }
   function ngay(s) { if (!s) return "–"; var p = String(s).slice(0, 10).split("-"); return p[2] + "/" + p[1] + "/" + p[0]; }
+  function homNay() { return new Date().toISOString().slice(0, 10); }
+  function sauThang(n) { var d = new Date(); d.setDate(d.getDate() + Math.round(n * 30.4)); return d.toISOString().slice(0, 10); }
   function note(t) { return el("p", { class: "dzq-note", text: t }); }
   function loi(r) { return r.error ? note("Lỗi: " + r.error.message) : null; }
 
@@ -188,9 +190,9 @@
     sb.from("v_tin_tuan_seg").select("*").eq("seg", seg).order("tuan").then(function (q) { veTuan(tuan, q); });
     sb.from("v_tin_seg").select("*").eq("seg", seg).order("ngay_thu_thap", { ascending: false }).order("ngay", { ascending: false }).limit(25).then(function (q) { veTin(tin, q); });
     Promise.all([
-      sb.from("v_thau_nam").select("*").eq("seg", seg).order("nam"),
-      sb.from("v_thau_hang_nam").select("*").eq("seg", seg).order("nam", { ascending: false }).order("gia_tri_ty", { ascending: false }).limit(40),
-      sb.from("v_thau_het_han").select("*").eq("seg", seg).gte("ngay_het_han_uoc", new Date().toISOString().slice(0, 10)).order("ngay_het_han_uoc").limit(400)
+      sb.from("thau_tom_nam").select("*").eq("seg", seg).order("nam"),
+      sb.from("thau_tom_hang_nam").select("*").eq("seg", seg).order("nam", { ascending: false }).order("gia_tri_ty", { ascending: false }).limit(40),
+      sb.from("thau_tom_het_han").select("*").eq("seg", seg).gte("ngay_het_han_uoc", homNay()).lte("ngay_het_han_uoc", sauThang(6)).order("gia_tri_ty", { ascending: false }).limit(3000)
     ]).then(function (qs) { veThau(thau, qs); });
     sb.from("du_bao").select("*").eq("seg", seg).order("ky").then(function (q) { veDuBao(db, q); });
     window.scrollTo(0, 0);
@@ -302,9 +304,9 @@
       })));
     }
     if (hh.length) {
-      var den = new Date(); den.setMonth(den.getMonth() + 6); den = den.toISOString().slice(0, 10);
-      var sap = hh.filter(function (x) { return x.ngay_het_han_uoc <= den; }).sort(function (a, b) { return b.gia_tri_ty - a.gia_tri_ty; });
-      box.appendChild(el("h4", { text: "Hợp đồng ước hết hạn trong 6 tháng tới: " + sap.length + " (lớn nhất trước)" }));
+      var sap = hh.slice().sort(function (a, b) { return b.gia_tri_ty - a.gia_tri_ty; });
+      var tongHH = sap.reduce(function (a, x) { return a + Number(x.gia_tri_ty || 0); }, 0);
+      box.appendChild(el("h4", { text: "Hợp đồng ước hết hạn trong 6 tháng tới: " + sap.length + " gói, " + so(tongHH) + " tỷ (20 gói lớn nhất)" }));
       box.appendChild(el("div", { class: "dzq-scroll" }, [el("table", { class: "dzq-tbl dzq-small" }, [el("tr", {}, ["Hết hạn (ước)", "CSYT", "Tỉnh", "Hạng BV", "Giá trị (tỷ)", "Hãng chính", "Nhà thầu"].map(function (h) { return el("th", { text: h }); }))].concat(
         sap.slice(0, 20).map(function (x) { return el("tr", {}, [ngay(x.ngay_het_han_uoc), x.csyt, x.tinh, x.hang_bv, so(x.gia_tri_ty, 1), x.hang_chinh, x.nha_thau_chinh].map(function (s) { return el("td", { text: s == null ? "–" : String(s) }); })); })))]));
       box.appendChild(note("Ngày hết hạn ước tính từ ngày trúng thầu + thời gian thực hiện. Khoảng 26% dòng năm 2026 có tên nhà thầu bị lỗi nguồn (ghi địa chỉ)."));

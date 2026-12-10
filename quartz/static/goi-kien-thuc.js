@@ -3,7 +3,7 @@
    Thêm gói mới: thêm đường dẫn gốc của gói vào danh sách GOI. */
 (function(){
   "use strict";
-  var GOI = ["/kien-thuc/flow-cytometry/giao-trinh", "/theo-doi-thi-truong/duyet"];
+  var GOI = ["/kien-thuc/flow-cytometry/giao-trinh", "/theo-doi-thi-truong/duyet", "/theo-doi-thi-truong/tong-quan"];
   function isGoi(path){
     path = (path || "").replace(/\.html$/, "").replace(/\/index$/, "/");
     return GOI.some(function(p){ return path === p || path.indexOf(p + "/") === 0; });

@@ -10,9 +10,9 @@ Mỗi ghi chú có một trạng thái: 🌱 **mầm** (mới ghi), 🌿 **đang
 ## Lối vào
 
 - 📘 [[kien-thuc/index|Kiến thức]] — ghi chú theo chủ đề, sửa dần theo thời gian
-- 🧭 [[lo-trinh/index|Lộ trình học]] — chuỗi bài có thứ tự, học từ đầu
-- ⚖️ [[phap-ly/index|Pháp lý]] — theo dõi văn bản về trang thiết bị y tế
 - 📰 [[diem-tin/index|Điểm tin]] — bản tin tổng hợp mỗi sáng, do AI biên soạn
+- 📊 [[diem-tin/ban-tin-tuan/index|Bản tin tuần]] — tin thị trường xét nghiệm (IVD) đã duyệt trong tuần
+- 🔎 [[diem-tin/phan-tich/index|Phân tích chuyên sâu]] — đọc sâu các tin thị trường quan trọng
 
 ## Mới cập nhật
 

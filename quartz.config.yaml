@@ -193,8 +193,14 @@ plugins:
   - source: "@quartz-community/footer"
     enabled: true
     options:
-      links:
-        Liên hệ: mailto:dam@dzamlab.org
+      links: {}
+      # Chân trang 3 cột. Chỉ liên kết tới trang đã có; thêm Giới thiệu, Thuật ngữ khi các trang đó được viết.
+      message: >-
+        <span style="display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1rem;margin:1rem 0">
+        <span><strong>Nội dung</strong><br><a href="/kien-thuc/">Kiến thức</a><br><a href="/kien-thuc/flow-cytometry/giao-trinh/">Giáo trình Flow cytometry</a><br><a href="/diem-tin/">Điểm tin</a></span>
+        <span><strong>Thị trường xét nghiệm</strong><br><a href="/diem-tin/ban-tin-tuan/">Bản tin tuần</a><br><a href="/diem-tin/phan-tich/">Phân tích chuyên sâu</a></span>
+        <span><strong>Kết nối</strong><br><a href="mailto:dam@dzamlab.org">Liên hệ</a><br><a href="/index.xml">RSS</a></span>
+        </span>
     layout:
       position: footer
       priority: 50

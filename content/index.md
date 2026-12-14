@@ -17,6 +17,7 @@ Mỗi ghi chú có một trạng thái: 🌱 **mầm** (mới ghi), 🌿 **đang
 
 ## Mới cập nhật
 
+- [[phap-ly/mfds-2026-cai-cach-cap-phep-ivd|Hàn Quốc cải cách cấp phép IVD (12/2026): so sánh với Việt Nam]]
 - [[phap-ly/qd-3857-qd-byt-2026-ke-hoach-chuyen-doi-so|Quyết định 3857/QĐ-BYT: chuyển đổi số y tế 2026–2030, tác động đến hậu kiểm và phân phối thiết bị y tế]]
 - [[kien-thuc/flow-cytometry/giao-trinh/index|Giáo trình Flow cytometry lâm sàng trên Navios EX và Kaluza C]] (29 chương)
 - [[kien-thuc/flow-cytometry/compensation-la-gi|Bù trừ huỳnh quang (compensation) trong flow cytometry]]

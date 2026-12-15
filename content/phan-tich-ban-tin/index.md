@@ -15,6 +15,7 @@ Nhiều bản tin y tế quốc tế mô tả những thay đổi có thể đ�
 | Số | Bài phân tích | Bản tin gốc | Lĩnh vực |
 | --- | --- | --- | --- |
 | 05 | [[phan-tich-ban-tin/panel-phan-tu-gia-re-dengue-senegal\|Panel phân tử giá rẻ phát hiện dengue, Zika, chikungunya tại Senegal]] | LabMedica, 14/12/2026 | Sốt xuất huyết, POCT, giám sát hệ gen |
+| 04 | [[phan-tich-ban-tin/mngs-viem-nao-mang-nao-delve-quest\|Quest phân phối xét nghiệm mNGS dịch não tủy của Delve Bio]] | BioSpace, 14/12/2026 | NGS, vi sinh phân tử |
 | 03 | [[phan-tich-ban-tin/quest-ket-qua-dat-lich-chatgpt\|Quest đưa kết quả và đặt lịch lấy máu vào ChatGPT]] | MarketScreener, 11/12/2026 | AI, hành trình người bệnh |
 | 02 | [[phan-tich-ban-tin/xet-nghiem-mau-phat-hien-alzheimer\|Xét nghiệm máu phát hiện Alzheimer]] | News-Medical, 08/12/2026 | Dấu ấn sinh học thần kinh |
 | 01 | [[phan-tich-ban-tin/labcorp-ket-qua-xet-nghiem-chatgpt\|Labcorp đưa kết quả xét nghiệm vào ChatGPT]] | Clinical Lab Products, 09/12/2026 | AI, dữ liệu sức khỏe |

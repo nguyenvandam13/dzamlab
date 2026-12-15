@@ -3,7 +3,7 @@ title: Phân tích bản tin y tế
 description: Đọc sâu các bản tin y tế, xét nghiệm quốc tế và đặt chúng vào bối cảnh y tế Việt Nam - khả thi, pháp lý, rủi ro.
 tags: [phan-tich-ban-tin]
 trang-thai: 🌿 đang viết
-cap-nhat: 2026-12-14
+cap-nhat: 2026-12-15
 ---
 
 Nhiều bản tin y tế quốc tế mô tả những thay đổi có thể đến Việt Nam trong vài năm tới: trí tuệ nhân tạo (AI) đọc kết quả xét nghiệm, xét nghiệm máu thay cho kỹ thuật xâm lấn, mô hình dịch vụ mới. Câu hỏi đặt ra cho người làm xét nghiệm là: mô hình đó có áp dụng được ở Việt Nam không, vướng quy định nào, và rủi ro nằm ở đâu. Chuyên mục này chọn từng bản tin và trả lời câu hỏi đó.
@@ -14,6 +14,7 @@ Nhiều bản tin y tế quốc tế mô tả những thay đổi có thể đ�
 
 | Số | Bài phân tích | Bản tin gốc | Lĩnh vực |
 | --- | --- | --- | --- |
+| 05 | [[phan-tich-ban-tin/panel-phan-tu-gia-re-dengue-senegal\|Panel phân tử giá rẻ phát hiện dengue, Zika, chikungunya tại Senegal]] | LabMedica, 14/12/2026 | Sốt xuất huyết, POCT, giám sát hệ gen |
 | 03 | [[phan-tich-ban-tin/quest-ket-qua-dat-lich-chatgpt\|Quest đưa kết quả và đặt lịch lấy máu vào ChatGPT]] | MarketScreener, 11/12/2026 | AI, hành trình người bệnh |
 | 02 | [[phan-tich-ban-tin/xet-nghiem-mau-phat-hien-alzheimer\|Xét nghiệm máu phát hiện Alzheimer]] | News-Medical, 08/12/2026 | Dấu ấn sinh học thần kinh |
 | 01 | [[phan-tich-ban-tin/labcorp-ket-qua-xet-nghiem-chatgpt\|Labcorp đưa kết quả xét nghiệm vào ChatGPT]] | Clinical Lab Products, 09/12/2026 | AI, dữ liệu sức khỏe |

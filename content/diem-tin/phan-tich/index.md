@@ -7,6 +7,12 @@ Mỗi tuần, một số tin trong [[diem-tin/ban-tin-tuan/index|Bản tin tuầ
 
 > [!info] Phân tích do AI soạn từ nguồn công khai, có người duyệt. Vui lòng kiểm tra nguồn gốc trước khi sử dụng.
 
+## Tuần 14–20/12/2026
+
+| Bài phân tích | Mã sự kiện |
+| --- | --- |
+| [[diem-tin/phan-tich/sk-2026-0181\|FDA phê duyệt Galleri (GRAIL), xét nghiệm máu tầm soát đa ung thư đầu tiên]] | SK-2026-0181 |
+
 ## Tuần 30/11–06/12/2026
 
 | Bài phân tích | Mã sự kiện |

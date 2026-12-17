@@ -8,5 +8,6 @@ description: Theo dõi văn bản pháp luật về trang thiết bị y tế.
 
 ## Bài phân tích
 
+- [[phap-ly/tang-quyen-loi-bhyt-2027|Tăng quyền lợi BHYT từ 2027]] — tác động đến người bệnh, thanh toán với bệnh viện (DRG) và đấu thầu thuốc, hóa chất, vật tư y tế (17/12/2026)
 - [[phap-ly/mfds-2026-cai-cach-cap-phep-ivd|Hàn Quốc cải cách cấp phép thiết bị chẩn đoán in vitro]] — so sánh với Nghị định 98/2021 và ưu nhược điểm nếu Việt Nam áp dụng (14/12/2026)
 - [[phap-ly/qd-3857-qd-byt-2026-ke-hoach-chuyen-doi-so|Quyết định 3857/QĐ-BYT: Kế hoạch chuyển đổi số y tế 2026–2030]] — tác động đến hậu kiểm và mô hình phân phối thiết bị y tế (09/12/2026)

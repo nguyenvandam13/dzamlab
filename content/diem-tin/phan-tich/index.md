@@ -11,6 +11,7 @@ Mỗi tuần, một số tin trong [[diem-tin/ban-tin-tuan/index|Bản tin tuầ
 
 | Bài phân tích | Mã sự kiện |
 | --- | --- |
+| [[diem-tin/phan-tich/sk-2026-0203\|Danaher giao mảng Chẩn đoán cho Chris Riley: dự báo thay đổi cách quản lý ở châu Á]] | SK-2026-0203 |
 | [[diem-tin/phan-tich/sk-2026-0181\|FDA phê duyệt Galleri (GRAIL), xét nghiệm máu tầm soát đa ung thư đầu tiên]] | SK-2026-0181 |
 
 ## Tuần 30/11–06/12/2026

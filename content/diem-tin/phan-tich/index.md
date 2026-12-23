@@ -7,6 +7,12 @@ Mỗi tuần, một số tin trong [[diem-tin/ban-tin-tuan/index|Bản tin tuầ
 
 > [!info] Phân tích do AI soạn từ nguồn công khai, có người duyệt. Vui lòng kiểm tra nguồn gốc trước khi sử dụng.
 
+## Tuần 21–27/12/2026
+
+| Bài phân tích | Mã sự kiện |
+| --- | --- |
+| [[diem-tin/phan-tich/sk-2026-0264\|Pharmacity bán xét nghiệm của DIAG: chuỗi nhà thuốc thứ ba gắn với phòng xét nghiệm]] | SK-2026-0264 |
+
 ## Tuần 14–20/12/2026
 
 | Bài phân tích | Mã sự kiện |

@@ -11,6 +11,7 @@ Mỗi tuần, một số tin trong [[diem-tin/ban-tin-tuan/index|Bản tin tuầ
 
 | Bài phân tích | Mã sự kiện |
 | --- | --- |
+| [[diem-tin/phan-tich/sk-2026-0303\|MERS-CoV ở Urumqi: đọc sâu sinh học phân tử, độc lực và khả năng lây]] | SK-2026-0303 |
 | [[diem-tin/phan-tich/sk-2026-0264\|Pharmacity bán xét nghiệm của DIAG: chuỗi nhà thuốc thứ ba gắn với phòng xét nghiệm]] | SK-2026-0264 |
 
 ## Tuần 14–20/12/2026

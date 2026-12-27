@@ -11,6 +11,7 @@ Mỗi tuần, một số tin trong [[diem-tin/ban-tin-tuan/index|Bản tin tuầ
 
 | Bài phân tích | Mã sự kiện |
 | --- | --- |
+| [[diem-tin/phan-tich/sk-2026-0317\|PLAD: xét nghiệm HPV16/18 trên giấy, đọc sâu số liệu và khả năng triển khai tại Việt Nam]] | SK-2026-0317 |
 | [[diem-tin/phan-tich/sk-2026-0306\|Polyp đã đổi cách đóng gói DNA trước khi thành ung thư: hệ quả cho xét nghiệm máu tìm polyp]] | SK-2026-0306 |
 | [[diem-tin/phan-tich/sk-2026-0303\|MERS-CoV ở Urumqi: đọc sâu sinh học phân tử, độc lực và khả năng lây]] | SK-2026-0303 |
 | [[diem-tin/phan-tich/sk-2026-0264\|Pharmacity bán xét nghiệm của DIAG: chuỗi nhà thuốc thứ ba gắn với phòng xét nghiệm]] | SK-2026-0264 |

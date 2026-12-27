@@ -141,6 +141,11 @@ def scope_css(css):
 .gt-ts .gt-login input{flex:1 1 240px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font:15px var(--sans)}
 .gt-ts .gt-btn{padding:8px 14px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;font:600 14px var(--sans);cursor:pointer}
 .gt-ts .gt-link{background:none;border:none;color:var(--accent);cursor:pointer;font:13px var(--sans);padding:0}
+/* Ô định nghĩa thuật ngữ gắn vào <body>, nằm ngoài .gt-ts nên cần kiểu riêng */
+.gt-tip{position:absolute;z-index:1000;max-width:340px;background:#1f2528;color:#f1f3f4;font:13.5px/1.5 "IBM Plex Sans",system-ui,sans-serif;padding:8px 11px;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.25);pointer-events:none}
+.gt-tip,.gt-tip i,.gt-tip small,.gt-tip br{color:#f1f3f4}
+.gt-tip b{color:#9ee3da}
+.gt-tip small{opacity:.8}
 .gt-ts .gt-bar{display:flex;justify-content:flex-end;gap:10px;font-size:12.5px;color:var(--muted);margin:0 0 6px}
 """
     return "/* Sinh tự động từ assets/style.css của giáo trình gốc (tools/giao-trinh-tin-sinh). */\n" + proc(blocks(css)) + extra
@@ -161,6 +166,7 @@ def patch_app(s):
     s = sub1(s, 'h:s.f+"#"+s.id}', 'h:U(s.f+"#"+s.id)}')
     s = sub1(s, 'h:c.f}); });', 'h:U(c.f)}); });')
     s = sub1(s, ' || (e.key==="k" && (e.ctrlKey||e.metaKey))', '')
+    s = sub1(s, 'var tip = el("div",{class:"tip"});', 'var tip = el("div",{class:"tip gt-tip"});')
     s = sub1(s, 'var main = document.querySelector("main");', 'var main = document.getElementById("gt-noidung");')
     s = sub1(s, 'el("a",{href:p.f}', 'el("a",{href:U(p.f)}')
     s = sub1(s, 'el("a",{href:n.f,class:"next"}', 'el("a",{href:U(n.f),class:"next"}')

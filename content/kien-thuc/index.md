@@ -16,6 +16,7 @@ Cây mục lục bên trái giữ đúng thứ tự đọc của từng gói. Ô
 | Gói | Nội dung | Trạng thái |
 | --- | --- | --- |
 | [Flow cytometry](/kien-thuc/flow-cytometry/) | Giáo trình Navios EX và Kaluza C (29 chương), bài chuyên đề | 🌳 giáo trình hoàn thiện |
+| [Tin sinh lâm sàng](/kien-thuc/tin-sinh/) | Giáo trình phân tích dữ liệu NGS trong sản khoa và ung thư (33 chương, cần đăng nhập) | 🌳 giáo trình hoàn thiện |
 
 Các nhóm ứng dụng khác như giải phẫu bệnh, hóa sinh, miễn dịch sẽ được bổ sung thành các gói riêng theo cùng cấu trúc.
 

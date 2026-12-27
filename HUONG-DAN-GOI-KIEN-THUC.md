@@ -45,3 +45,20 @@ npx quartz build
 - Thêm chương mới vào giáo trình gốc thì khai báo nó trong `PARTS` của `convert.py`.
 
 Không sửa tay các file trong `content/kien-thuc/flow-cytometry/giao-trinh/` — lần chuyển đổi sau sẽ ghi đè. Sửa nội dung ở bản HTML gốc rồi chạy lại.
+
+### Giáo trình Tin sinh lâm sàng (nội dung cần đăng nhập)
+
+Bản gốc nằm trên OneDrive, thư mục `GiaoTrinh-TinSinh` (cạnh thư mục giáo trình Flow). Khác giáo trình Flow, nội dung chương **không** để dạng đọc được trong repo:
+
+- Mỗi trang chương trên site chỉ có tiêu đề, mô tả ngắn và khung đăng nhập. Thân chương và dữ liệu tra cứu (thuật ngữ, mục) được mã hóa AES-256-GCM, lưu ở `content/kien-thuc/tin-sinh/giao-trinh/assets/nd/*.json`.
+- Khóa giải mã nằm trong bảng Supabase `giao_trinh_khoa` (project dzamlab-thi-truong, dòng `goi = 'tin-sinh'`). Chính sách RLS chỉ cho email có trong bảng `nguoi_duyet` đọc khóa, nên đăng nhập email giống mục Theo dõi thị trường. Muốn cho thêm người xem: thêm email vào `nguoi_duyet` (lưu ý bảng này cũng cấp quyền duyệt tin thị trường).
+- Khóa không bao giờ ghi vào repo. Khi cập nhật, lấy khóa từ Supabase ra một file tạm ngoài repo rồi chạy:
+
+```bash
+pip install cryptography beautifulsoup4 lxml
+GT_KEY_FILE=<file khóa> python3 tools/giao-trinh-tin-sinh/build_site.py <thư mục GiaoTrinh-TinSinh> .
+npx quartz build
+```
+
+- Đổi khóa (ví dụ khi thu hồi quyền một người đã từng xem): tạo khóa mới, cập nhật dòng trong `giao_trinh_khoa`, chạy lại bộ chuyển đổi với khóa mới.
+- Không sửa tay các file trong `content/kien-thuc/tin-sinh/giao-trinh/`; lần chuyển đổi sau sẽ ghi đè.

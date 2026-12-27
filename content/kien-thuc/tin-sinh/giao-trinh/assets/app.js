@@ -54,7 +54,7 @@
   }
 
   /* Chú thích thuật ngữ viết tắt */
-  var tip = el("div",{class:"tip"}); tip.style.display="none"; document.body.appendChild(tip);
+  var tip = el("div",{class:"tip gt-tip"}); tip.style.display="none"; document.body.appendChild(tip);
   var abbr = D.gloss.filter(function(g){ return /^[A-Za-z0-9\-\/]{2,12}$/.test(g.term) && (g.term.match(/[A-Z]/g)||[]).length>=2; });
   abbr.sort(function(a,b){ return b.term.length-a.term.length; });
   if (main && abbr.length){

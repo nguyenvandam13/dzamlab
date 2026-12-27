@@ -1,0 +1,307 @@
+"""Đưa các khóa học quản lý (HTML) lên dzamlab.org, nội dung được mã hóa.
+
+Cùng cách với giáo trình Tin sinh: trang trên site chỉ có tiêu đề, mô tả và khung đăng nhập;
+thân chương, dữ liệu tra cứu và file Excel đi kèm được mã hóa AES-256-GCM trong assets/nd/.
+Khóa giải mã nằm ở bảng Supabase giao_trinh_khoa (project dzamlab-thi-truong), mỗi khóa học một dòng,
+chỉ người có email trong bảng nguoi_duyet đọc được (RLS).
+
+Cách dùng (khóa không bao giờ ghi vào repo):
+  pip install cryptography beautifulsoup4 lxml
+  GT_KEY_FILE=<file khóa> python3 tools/giao-trinh-khoa-hoc/build_site.py <khóa học> <thư mục GiaoTrinh-...> .
+<khóa học> là một trong: ke-toan-quan-tri, cost-of-quality, kiem-soat-noi-bo.
+Chạy lại khi bản gốc thay đổi: thư mục giao-trinh/ của khóa được ghi đè. Không sửa tay các file sinh ra.
+"""
+import base64, datetime, glob, json, os, re, shutil, sys
+from bs4 import BeautifulSoup
+from cryptography.exceptions import InvalidTag
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SB_URL = "https://wvghavdszqdmaafsbmia.supabase.co"
+SB_KEY = "sb_publishable_mv6eOpmhEliAEW1RkoYXiA_YZOAT-Jc"
+
+# Sáu phần của mỗi khóa: (thư mục, mô tả). Tên phần và số chương lấy từ data.js; thứ tự phải khớp.
+KHOA = {
+    "ke-toan-quan-tri": {
+        "desc": "Giáo trình tự học kế toán quản trị cho dịch vụ xét nghiệm: chi phí, giá thành, định giá, đưa kỹ thuật mới vào, dự toán và kiểm soát (cần đăng nhập).",
+        "parts": [
+            ("1-nen-tang", "Kế toán quản trị giúp gì, đọc báo cáo tài chính, phân loại và ước lượng chi phí."),
+            ("2-gia-thanh", "Hóa chất, nhân công, thiết bị, phân bổ chi phí chung, ABC và TDABC, giá thành một mẫu NGS."),
+            ("3-gia-va-quyet-dinh", "Hòa vốn, định giá, quyết định ngắn hạn, mua thuê hay đặt máy, nút cổ chai, thẩm định đầu tư."),
+            ("4-ky-thuat-moi", "Hồ sơ đề xuất, ngân sách thẩm định, rủi ro và theo dõi sau triển khai."),
+            ("5-ke-hoach-kiem-soat", "Dự toán, phân tích chênh lệch, tồn kho, trung tâm trách nhiệm, chỉ số và báo cáo."),
+            ("6-thuc-hanh-tra-cuu", "Dự án cuối khóa, khung pháp lý, từ điển thuật ngữ, ngân hàng câu hỏi và tài liệu."),
+        ],
+    },
+    "cost-of-quality": {
+        "desc": "Giáo trình tự học chi phí chất lượng (Cost of Quality) cho dịch vụ xét nghiệm: bốn ngăn chi phí, đo bằng tiền, tìm chỗ mất tiền, quyết định và triển khai (cần đăng nhập).",
+        "parts": [
+            ("1-nen-tang", "Chi phí chất lượng là gì, bốn ngăn chi phí, các mô hình, mức chất lượng nên chọn, chi phí ẩn."),
+            ("2-do-bang-tien", "Lập sổ chi phí chất lượng, đo từng ngăn, rủi ro và chi phí kỳ vọng, chỉ số và chuẩn hóa."),
+            ("3-cho-tien-mat", "Trước, trong và sau xét nghiệm; máy, hóa chất, nhà cung cấp; con người."),
+            ("4-ky-thuat-moi", "Chi phí chất lượng của một mẫu NGS, thẩm định, đưa chất lượng vào giá bán."),
+            ("5-quyet-dinh-trien-khai", "Hồ sơ đầu tư, chọn việc và kiểm chứng, báo cáo cho lãnh đạo, chương trình 12 tháng, bốn ca thật."),
+            ("6-thuc-hanh-tra-cuu", "Dự án cuối khóa, khung pháp lý, từ điển thuật ngữ, ngân hàng câu hỏi và tài liệu."),
+        ],
+    },
+    "kiem-soat-noi-bo": {
+        "desc": "Giáo trình tự học kiểm soát nội bộ và quản trị rủi ro cho dịch vụ xét nghiệm: COSO, ba tuyến, đo rủi ro bằng tiền, kiểm soát từng chu trình (cần đăng nhập).",
+        "parts": [
+            ("1-nen-tang", "Kiểm soát nội bộ, khung COSO, khẩu vị rủi ro, ba tuyến, vì sao kiểm soát thất bại."),
+            ("2-tim-va-do-rui-ro", "Sổ rủi ro, ma trận rủi ro, đo rủi ro bằng tiền, xử lý rủi ro và chỉ số cảnh báo."),
+            ("3-thiet-ke-kiem-tra", "Các loại chốt kiểm soát, tách vai và phân quyền, lưu đồ, kiểm tra kiểm soát."),
+            ("4-tung-chu-trinh", "Mua hàng, kho hóa chất, doanh thu, máy đặt và bên thứ ba, LIS, dữ liệu, liên tục hoạt động."),
+            ("5-ky-thuat-moi-giam-sat", "Kiểm soát khi triển khai NGS, xung đột lợi ích, kiểm toán nội bộ, báo cáo rủi ro, bốn ca thật."),
+            ("6-thuc-hanh-tra-cuu", "Dự án cuối khóa, khung pháp lý, từ điển thuật ngữ, ngân hàng câu hỏi và tài liệu."),
+        ],
+    },
+}
+# Số chương cuối của từng phần, dùng để đổi link sang chương của khóa khác mà không cần bản gốc khóa đó.
+CUOI = {
+    "ke-toan-quan-tri": (4, 11, 17, 20, 25, 29),
+    "cost-of-quality": (5, 12, 17, 20, 25, 29),
+    "kiem-soat-noi-bo": (5, 9, 13, 20, 25, 29),
+}
+# Thư mục trên OneDrive -> khóa học
+FOLDER = {"GiaoTrinh-KeToanQuanTri": "ke-toan-quan-tri", "GiaoTrinh-CostOfQuality": "cost-of-quality", "GiaoTrinh-KiemSoatNoiBo": "kiem-soat-noi-bo"}
+
+# Câu nói về bản để trên máy, đổi cho đúng khi đọc trên site: (khóa, trang, câu gốc, câu mới)
+TIM = "Mục lục các chương ở cây bên trái trang (trên điện thoại: nút menu). Ô tìm ở đầu mỗi chương (phím <code>/</code>)"
+TIM_CU = "Mục lục bên trái luôn hiện. Ô tìm kiếm (phím <code>/</code> hoặc <code>Ctrl</code>+<code>K</code>)"
+TEXT_FIX = [
+    ("ke-toan-quan-tri", "index", "Mục lục bên trái luôn hiện, kèm các mục của chương đang đọc. Ô tìm kiếm ở đầu mục lục (phím <code>/</code> hoặc <code>Ctrl</code>+<code>K</code>)", TIM),
+    ("ke-toan-quan-tri", "index", "nằm cùng thư mục.", "(bấm vào tên file để tải)."),
+    ("cost-of-quality", "index", "<p>Liên kết trên mở được khi hai thư mục khóa học nằm cạnh nhau trong cùng thư mục cha, đúng như trên OneDrive.</p>", ""),
+    ("cost-of-quality", "index", TIM_CU, TIM),
+    ("cost-of-quality", "index", "nằm cùng thư mục:", "(bấm vào tên file để tải):"),
+    ("cost-of-quality", "ch26", "cùng thư mục với giáo trình:", "bấm vào tên file để tải:"),
+    ("kiem-soat-noi-bo", "index", " Liên kết mở được khi các thư mục khóa học nằm cạnh nhau, đúng như trên OneDrive.", ""),
+    ("kiem-soat-noi-bo", "index", TIM_CU, TIM),
+    ("kiem-soat-noi-bo", "index", "nằm cùng thư mục:", "(bấm vào tên file để tải):"),
+    ("kiem-soat-noi-bo", "ch26", "cùng thư mục với giáo trình:", "bấm vào tên file để tải:"),
+]
+
+
+def yq(s):
+    return json.dumps(s, ensure_ascii=False)
+
+
+def base(goi):
+    return f"/kien-thuc/{goi}/giao-trinh"
+
+
+def url(goi, page):
+    """'index' hoặc 'chNN' -> đường dẫn trên site."""
+    if page == "index":
+        return base(goi) + "/"
+    n = int(page[2:])
+    k = next(i for i, c in enumerate(CUOI[goi]) if n <= c)
+    return f"{base(goi)}/{KHOA[goi]['parts'][k][0]}/chuong-{n:02d}"
+
+
+def fix_links(goi, h, files):
+    def one(m):
+        href = m[1]
+        x = re.fullmatch(r"(?:\.\./\.\./[^/]+/([^/]+)/)?(index|ch\d\d)\.html(#.*)?", href)
+        if x:
+            return f'href="{url(FOLDER[x[1]] if x[1] else goi, x[2])}{x[3] or ""}"'
+        if href in files:
+            return f'href="#" data-tai="{href}"'
+        assert href.startswith(("http://", "https://", "#")), ("link lạ", href)
+        return m[0]
+    h = re.sub(r'href="([^"]*)"', one, h)
+    for f in files:
+        h = h.replace(f"<code>{f}</code>", f'<a href="#" data-tai="{f}">{f}</a>')
+    return h
+
+
+def main_html(path):
+    m = BeautifulSoup(open(path, encoding="utf8").read(), "lxml").find("main")
+    h1 = m.find("header", class_="chap").find("h1")
+    title = h1.get_text(" ", strip=True)
+    h1.decompose()
+    return title, m.decode_contents()
+
+
+def stub(goi, page, title, desc, chuong=None, cuoi=""):
+    b = base(goi)
+    fm = ["---", f"title: {yq(title)}", f"description: {yq(desc)}", f"tags: [{goi}, giao-trinh-{goi}]",
+          "trang-thai: 🌳 hoàn thiện", f"cap-nhat: {datetime.date.today()}"]
+    if chuong:
+        fm.append(f"chuong: {yq(chuong)}")
+    return "\n".join(fm) + f"""
+---
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="{b}/assets/style.css">
+
+<div class="gt-kh"><div id="gt-tim"></div><div id="gt-noidung" data-page="{page}"><p class="gt-note">Nội dung giáo trình chỉ dành cho người được cấp quyền. Đang kiểm tra đăng nhập…</p><noscript><p class="gt-note">Cần bật JavaScript để đăng nhập và xem nội dung.</p></noscript></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="{b}/assets/khoa.js"></script>
+{cuoi}
+*Biên soạn cùng AI · Dam duyệt*
+"""
+
+
+def scope_css(css):
+    """Giới hạn CSS của bản gốc vào khung .gt-kh; bỏ phần bố cục trang và mục lục."""
+    DROP = re.compile(r"^(html|body|h1|\.layout|#toc|#mb|#toc[ .].*)$")
+
+    def blocks(t):
+        i = 0
+        while (j := t.find("{", i)) >= 0:
+            d, k = 1, j + 1
+            while d:
+                d += {"{": 1, "}": -1}.get(t[k], 0); k += 1
+            yield t[i:j].strip(), t[j + 1:k - 1]
+            i = k
+
+    def sel(pre):
+        keep = []
+        for p in map(str.strip, pre.split(",")):
+            if DROP.match(p):
+                continue
+            if p.startswith("#tip"):
+                keep.append(p.replace("#tip", "#gt-tip"))
+            elif p in ("main", ":root"):
+                keep.append(".gt-kh")
+            else:
+                keep.append(".gt-kh " + p)
+        return ",".join(keep)
+
+    def proc(t):
+        res = []
+        for pre, body in blocks(t):
+            if pre.startswith("@media"):
+                inner = proc(body)
+                if inner:
+                    res.append(f"{pre}{{{inner}}}")
+            elif not pre.startswith("@") and (s := sel(pre)):
+                res.append(f"{s}{{{body}}}")
+        return "\n".join(res)
+
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    return "/* Sinh tự động từ assets/style.css của giáo trình gốc (tools/giao-trinh-khoa-hoc). */\n" + proc(css) + "\n" + open(os.path.join(HERE, "bo-sung.css"), encoding="utf8").read()
+
+
+def patch_app(s):
+    def sub(a, b, n=1):
+        nonlocal s
+        assert s.count(a) == n, (s.count(a), a)
+        s = s.replace(a, b)
+
+    def cut(a, b):
+        nonlocal s
+        assert s.count(a) == 1 and s.count(b) == 1, (a, b)
+        s = s[:s.index(a)] + s[s.index(b):]
+    # Quartz đã có mục lục; chỉ giữ ô tìm
+    sub('var toc=$("#toc");', 'var toc=$("#gt-tim");')
+    cut(' var bt=el("a","bt"', ' var q=el("input");')
+    cut('var list=el("div");toc.appendChild(list);', ' q.oninput=')
+    sub('list.style.display=v?"none":"";', "")
+    sub('||((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k")', "")
+    sub('toc.classList.add("open");', "")
+    cut(' var mb=el("button"', '}\nvar box=$("#chapcards")')
+    # data.js đã đổi c.f sang đường dẫn trên site, trang mở đầu có n rỗng
+    sub('if(c.f==="index.html")return;', "if(!c.n)return;")
+    sub('$$("main p,main li,main td")', '$$("#gt-noidung p,#gt-noidung li,#gt-noidung td")')
+    sub('tip.id="tip"', 'tip.id="gt-tip"')
+    sub(',here=(location.pathname.split("/").pop()||"index.html")', "")
+    assert "main" not in s and "list" not in s and "here" not in s
+    return "/* Sinh tự động từ app.js của giáo trình gốc (tools/giao-trinh-khoa-hoc). */\n" + s
+
+
+def main():
+    goi, src, repo = sys.argv[1:4]
+    cfg, b = KHOA[goi], base(goi)
+    key = base64.b64decode(open(os.environ["GT_KEY_FILE"]).read().strip())
+    assert len(key) == 32
+    aes = AESGCM(key)
+    out = os.path.join(repo, "content") + b
+    nd = os.path.join(out, "assets", "nd")
+
+    # Giữ nguyên bản mã hóa cũ nếu nội dung không đổi, để PR chỉ hiện chương thật sự thay đổi
+    cu = {os.path.basename(p): open(p).read() for p in glob.glob(os.path.join(nd, "*.json"))}
+    shutil.rmtree(out, ignore_errors=True)
+    os.makedirs(nd)
+
+    def enc(name, raw):
+        raw = raw.encode("utf8") if isinstance(raw, str) else raw
+        txt = cu.get(name + ".json")
+        if txt:
+            j = json.loads(txt)
+            try:
+                if aes.decrypt(base64.b64decode(j["iv"]), base64.b64decode(j["ct"]), None) != raw:
+                    txt = None
+            except InvalidTag:
+                txt = None
+        if not txt:
+            iv = os.urandom(12)
+            txt = json.dumps({"iv": base64.b64encode(iv).decode(), "ct": base64.b64encode(aes.encrypt(iv, raw, None)).decode()})
+        with open(os.path.join(nd, name + ".json"), "w") as f:
+            f.write(txt)
+
+    def write(rel, text):
+        p = os.path.join(out, rel)
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, "w", encoding="utf8") as f:
+            f.write(text)
+
+    asset = lambda n: open(os.path.join(src, "assets", n), encoding="utf8").read()
+    data = asset("data.js")
+    D = json.loads(data[data.index("=") + 1:].strip().rstrip(";"))
+    files = [os.path.basename(p) for p in sorted(glob.glob(os.path.join(src, "*.xlsx")))]
+    for f in files:  # Quartz đổi tên file sang chữ thường khi xuất
+        enc(f.lower(), open(os.path.join(src, f), "rb").read())
+
+    # các phần, theo thứ tự trong data.js
+    parts = {}
+    for c in D["ch"]:
+        if c["n"]:
+            parts.setdefault(c["p"], []).append(c)
+    assert len(parts) == len(cfg["parts"])
+    assert tuple(int(cs[-1]["n"]) for cs in parts.values()) == CUOI[goi], "số chương của phần đã đổi, sửa bảng CUOI"
+
+    fixes = [x for x in TEXT_FIX if x[0] == goi]
+
+    def body(page):
+        t, h = main_html(os.path.join(src, page + ".html"))
+        for _, p, a, z in fixes:
+            if p == page:
+                assert h.count(a) == 1, ("TEXT_FIX không khớp", page, a)
+                h = h.replace(a, z)
+        assert "OneDrive" not in h, page
+        enc(page, fix_links(goi, h, files))
+        return t
+
+    ten = body("index")
+    links, muc = [], []
+    for (slug, pdesc), (pt, cs) in zip(cfg["parts"], parts.items()):
+        pt = pt.replace(". ", " · ", 1)
+        muc = []
+        for c in cs:
+            page = "ch" + c["n"]
+            title = f'{c["n"]} · {body(page)}'
+            write(f"{slug}/chuong-{c['n']}.md", stub(goi, page, title, c["d"], c["n"]))
+            muc.append(f"- [{title}]({url(goi, page)})")
+        write(f"{slug}/index.md", "\n".join(["---", f"title: {yq(pt)}", f"description: {yq(pdesc)}", f"tags: [{goi}, giao-trinh-{goi}]", "---", "", pdesc, "", *muc, "",
+                                             "Nội dung từng chương cần đăng nhập email.", "", f"[← Về trang giáo trình]({b}/)", ""]))
+        links.append(f"- [{pt}]({b}/{slug}/)")
+    write("index.md", stub(goi, "index", ten, cfg["desc"], cuoi="\n" + "\n".join(links) + "\n"))
+
+    for x in D["ch"] + D["g"]:
+        x["f"] = url(goi, x["f"].removesuffix(".html"))
+    enc("data", json.dumps(D, ensure_ascii=False))
+    write("assets/style.css", scope_css(asset("style.css")))
+    write("assets/app.js", patch_app(asset("app.js")))
+    write("assets/figs.js", asset("figs.js"))
+    js = open(os.path.join(HERE, "khoa.template.js"), encoding="utf8").read()
+    for a, z in (("__TEN__", ten), ("__SB_URL__", SB_URL), ("__SB_KEY__", SB_KEY), ("__BASE__", b), ("__GOI__", goi)):
+        js = js.replace(a, z)
+    write("assets/khoa.js", js)
+    print(goi, len(D["ch"]), "trang,", len(files), "file Excel")
+
+
+if __name__ == "__main__":
+    main()

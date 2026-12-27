@@ -17,6 +17,11 @@ Cây mục lục bên trái giữ đúng thứ tự đọc của từng gói. Ô
 | --- | --- | --- |
 | [Flow cytometry](/kien-thuc/flow-cytometry/) | Giáo trình Navios EX và Kaluza C (29 chương), bài chuyên đề | 🌳 giáo trình hoàn thiện |
 | [Tin sinh lâm sàng](/kien-thuc/tin-sinh/) | Giáo trình phân tích dữ liệu NGS trong sản khoa và ung thư (33 chương, cần đăng nhập) | 🌳 giáo trình hoàn thiện |
+| [Kế toán quản trị](/kien-thuc/ke-toan-quan-tri/) | Giáo trình chi phí, giá thành và định giá dịch vụ xét nghiệm (29 chương, cần đăng nhập) | 🌳 giáo trình hoàn thiện |
+| [Cost of Quality](/kien-thuc/cost-of-quality/) | Giáo trình chi phí chất lượng của phòng xét nghiệm (29 chương, cần đăng nhập) | 🌳 giáo trình hoàn thiện |
+| [Kiểm soát nội bộ và quản trị rủi ro](/kien-thuc/kiem-soat-noi-bo/) | Giáo trình kiểm soát nội bộ và quản trị rủi ro cho dịch vụ xét nghiệm (29 chương, cần đăng nhập) | 🌳 giáo trình hoàn thiện |
+
+Ba gói Kế toán quản trị, Cost of Quality, Kiểm soát nội bộ và quản trị rủi ro thuộc nhóm quản lý dịch vụ xét nghiệm, nên đọc theo thứ tự đó vì gói sau dùng lại ví dụ của gói trước.
 
 Các nhóm ứng dụng khác như giải phẫu bệnh, hóa sinh, miễn dịch sẽ được bổ sung thành các gói riêng theo cùng cấu trúc.
 

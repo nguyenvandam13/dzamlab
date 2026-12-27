@@ -62,3 +62,20 @@ npx quartz build
 
 - Đổi khóa (ví dụ khi thu hồi quyền một người đã từng xem): tạo khóa mới, cập nhật dòng trong `giao_trinh_khoa`, chạy lại bộ chuyển đổi với khóa mới.
 - Không sửa tay các file trong `content/kien-thuc/tin-sinh/giao-trinh/`; lần chuyển đổi sau sẽ ghi đè.
+
+### Các khóa học quản lý (nội dung cần đăng nhập)
+
+Ba giáo trình `ke-toan-quan-tri`, `cost-of-quality`, `kiem-soat-noi-bo` đăng cùng cách với giáo trình Tin sinh: nội dung mã hóa trong `giao-trinh/assets/nd/`, khóa giải mã ở bảng Supabase `giao_trinh_khoa` (mỗi khóa học một dòng, cột `goi` là tên ở trên), người xem là email trong `nguoi_duyet`. File Excel đi kèm cũng được mã hóa và giải mã khi bấm tải.
+
+Bản gốc nằm trên OneDrive, cạnh giáo trình Flow và Tin sinh: `3. KE TOAN QUAN TRI/GiaoTrinh-KeToanQuanTri`, `4. COST OF QUALITY/GiaoTrinh-CostOfQuality`, `5. KIEM SOAT NOI BO/GiaoTrinh-KiemSoatNoiBo`. Khi bản gốc thay đổi, lấy khóa từ Supabase ra một file tạm ngoài repo rồi chạy:
+
+```bash
+pip install cryptography beautifulsoup4 lxml
+GT_KEY_FILE=<file khóa> python3 tools/giao-trinh-khoa-hoc/build_site.py <khóa học> <thư mục GiaoTrinh-...> .
+npx quartz build
+```
+
+- Bộ chuyển đổi tự đổi link giữa các khóa (bản gốc trỏ theo thư mục OneDrive) sang đường dẫn trên site, và sửa các câu nói về bản để trên máy (bảng `TEXT_FIX`).
+- Chương không đổi thì file mã hóa giữ nguyên, nên PR chỉ hiện các chương đã sửa.
+- Thêm khóa học mới: tạo khóa 32 byte (base64) và thêm một dòng vào `giao_trinh_khoa`; khai báo trong `KHOA`, `CUOI`, `FOLDER` của `build_site.py`; thêm đường dẫn vào `GOI` trong `quartz/static/goi-kien-thuc.js`; viết `index.md` của gói.
+- Không sửa tay các file trong `giao-trinh/`; lần chuyển đổi sau sẽ ghi đè.

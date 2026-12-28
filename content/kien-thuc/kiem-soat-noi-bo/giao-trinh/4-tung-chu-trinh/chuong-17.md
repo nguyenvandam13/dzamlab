@@ -1,9 +1,9 @@
 ---
-title: "17 · Máy đặt, hợp đồng và bên thứ ba"
-description: "Kiểm soát máy đặt theo hóa chất, cam kết sản lượng, nơi nhận mẫu gửi, và nhà cung cấp giữ dữ liệu của mình"
+title: "17 · Máy đặt, đại lý và bên thứ ba"
+description: "Ai chịu trách nhiệm gì giữa hãng, công ty nhập khẩu và công ty thương mại; máy đặt theo cam kết; thẩm tra đại lý; phụ thuộc hãng và phụ thuộc một người"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "17"
 ---
 

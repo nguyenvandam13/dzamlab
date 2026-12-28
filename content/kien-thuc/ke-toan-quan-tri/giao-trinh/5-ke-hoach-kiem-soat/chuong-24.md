@@ -1,9 +1,9 @@
 ---
-title: "24 · Trung tâm trách nhiệm và lợi nhuận theo khách hàng"
-description: "Ai chịu trách nhiệm về số nào, giá chuyển giao giữa các phòng, khách hàng nào thật sự có lãi"
+title: "24 · Ai chịu trách nhiệm con số nào"
+description: "Trung tâm trách nhiệm, lãi theo vùng và theo khách, lợi nhuận còn lại, giá chuyển giao giữa hai công ty, thưởng"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "24"
 ---
 

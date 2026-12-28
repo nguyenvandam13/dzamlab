@@ -1,9 +1,9 @@
 ---
-title: "11 · Đọc nghiên cứu giá thành xét nghiệm"
-description: "Cách đọc và phản biện năm nghiên cứu đã công bố; những gì mang về áp dụng được và những gì không"
+title: "11 · Khách hàng tính giá một mẫu NGS và đọc nghiên cứu chi phí"
+description: "Chi phí một mẫu theo số mẫu mỗi mẻ; so với gửi ngoài; mang nghiên cứu ở Ý, Pháp, Anh, Mỹ vào bài chào hàng mà không nói quá"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "11"
 ---
 

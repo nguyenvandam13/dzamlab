@@ -1,9 +1,9 @@
 ---
 title: "12 · Chỉ số và chuẩn hóa"
-description: "Chia cho cái gì để so được, tỉ lệ lỗi trên một triệu, thang sigma, bộ chỉ số tối thiểu và bẫy khi đặt chỉ tiêu"
+description: "Chia cho cái gì để so được, đơn hàng hoàn hảo, độ sẵn sàng của máy, thang sigma, tải việc của kỹ sư, và bẫy khi đặt chỉ tiêu"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "12"
 ---
 

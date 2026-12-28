@@ -1,9 +1,9 @@
 ---
-title: "22 · Xung đột lợi ích, quà tặng và hoa hồng"
-description: "Vì sao bán xét nghiệm dễ trượt vào vùng cấm, các vụ thật, quy tắc quà tặng dùng được, và kênh báo tin"
+title: "22 · Xung đột lợi ích, hoa hồng và đấu thầu"
+description: "Vì sao bán thiết bị y tế dễ trượt vào vùng cấm, các vụ thật, bốn câu hỏi cho mọi khoản chi, và cách nộp một hồ sơ thầu sạch"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "22"
 ---
 

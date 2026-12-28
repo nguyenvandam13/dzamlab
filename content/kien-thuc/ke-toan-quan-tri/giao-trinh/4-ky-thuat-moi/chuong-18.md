@@ -1,9 +1,9 @@
 ---
-title: "18 · Hồ sơ đề xuất một kỹ thuật mới"
-description: "Từ nhu cầu lâm sàng đến quyết định đầu tư: năm cổng, dự báo mẫu, so bốn phương án, hồ sơ hai trang"
+title: "18 · Hồ sơ ra mắt một dòng hàng mới: NGS"
+description: "Đếm nhu cầu thật, chọn vị trí trong chuỗi, dựng năm bảng của hồ sơ, giá bán, vốn, người"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "18"
 ---
 

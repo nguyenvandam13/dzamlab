@@ -1,9 +1,9 @@
 ---
-title: "20 · Đưa chất lượng vào giá bán"
-description: "Chi phí chất lượng trong giá thành, giá có điều kiện, khi nào chất lượng cho phép bán cao hơn, và hiệu quả kinh tế của ISO 15189"
+title: "20 · Đưa chất lượng vào giá bán và hồ sơ thầu"
+description: "Chi phí phục vụ từng khách, giảm giá thì phải bán thêm bao nhiêu, bán cam kết theo bậc, tổng chi phí sở hữu của khách, và viết hồ sơ thầu bằng bằng chứng"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "20"
 ---
 

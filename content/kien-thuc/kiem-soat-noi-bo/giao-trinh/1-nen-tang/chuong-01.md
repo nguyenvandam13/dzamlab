@@ -1,9 +1,9 @@
 ---
 title: "01 · Kiểm soát nội bộ là gì"
-description: "Một vụ án có thật ở khoa xét nghiệm, định nghĩa kiểm soát nội bộ, ba nhóm mục tiêu, và giới hạn của nó"
+description: "Một vụ án có thật nhìn từ phía bên bán, định nghĩa kiểm soát nội bộ, ba nhóm mục tiêu, và giới hạn của nó"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "01"
 ---
 

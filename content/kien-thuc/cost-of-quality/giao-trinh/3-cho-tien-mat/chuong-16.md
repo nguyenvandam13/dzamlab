@@ -1,9 +1,9 @@
 ---
-title: "16 · Máy, hóa chất và nhà cung cấp"
-description: "Giá của thời gian dừng máy, so hợp đồng theo tổng chi phí chứ không theo giá test, và đòi lại chi phí lỗi từ nhà cung cấp"
+title: "16 · Máy tại khách hàng: sửa chữa, linh kiện, đòi hãng"
+description: "Lượt sửa thứ hai, hỏi trước khi đi, tủ linh kiện, máy đặt là tài sản của ta, ai chịu tiền giữa hãng, bên nhập khẩu và bên bán, và cách đòi bồi hoàn"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "16"
 ---
 

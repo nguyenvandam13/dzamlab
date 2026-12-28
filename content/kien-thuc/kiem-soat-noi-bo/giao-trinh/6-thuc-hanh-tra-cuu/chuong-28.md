@@ -3,7 +3,7 @@ title: "28 · Từ điển thuật ngữ"
 description: "Mọi thuật ngữ của giáo trình, kèm tiếng Anh và chương xuất hiện"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "28"
 ---
 

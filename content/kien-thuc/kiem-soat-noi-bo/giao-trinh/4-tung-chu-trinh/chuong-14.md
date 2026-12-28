@@ -1,9 +1,9 @@
 ---
-title: "14 · Từ mua hàng đến thanh toán"
-description: "Nơi tiền ra nhiều nhất: chọn nhà cung cấp, đặt, nhận, so ba chứng từ, trả tiền, và các kiểu gian lận hóa đơn"
+title: "14 · Mua hàng nhập khẩu đến thanh toán"
+description: "Dự báo, đặt hãng, giấy tờ, thông quan, nhập kho, so chứng từ, trả ngoại tệ; giao dịch giữa các công ty cùng nhóm"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "14"
 ---
 

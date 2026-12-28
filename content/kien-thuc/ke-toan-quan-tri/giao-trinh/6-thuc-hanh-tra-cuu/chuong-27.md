@@ -1,9 +1,9 @@
 ---
-title: "27 · Khung pháp lý và chuẩn liên quan ở Việt Nam"
-description: "Văn bản về giá dịch vụ, chế độ kế toán, tự chủ tài chính, đấu thầu; điều gì cần hỏi lại"
+title: "27 · Khung pháp lý cho công ty thiết bị y tế"
+description: "Lưu hành, truy xuất, kê khai giá, đấu thầu, hóa đơn, giao dịch liên kết, chế độ kế toán: văn bản nào ảnh hưởng con số nào"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "27"
 ---
 

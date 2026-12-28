@@ -1,9 +1,9 @@
 ---
-title: "15 · Kho hóa chất: đối chiếu tiêu hao"
-description: "Phép đối chiếu quan trọng nhất của khóa: kho, máy và LIS; kiểm kê đúng cách; hủy hàng và hàng mẫu"
+title: "15 · Kho, chuỗi lạnh và đối chiếu hàng"
+description: "Phép đối chiếu quan trọng nhất của khóa: nhập, xuất, hóa đơn theo lô; kiểm kê đúng cách; nhiệt độ; hàng mẫu, ký gửi, trả lại"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "15"
 ---
 

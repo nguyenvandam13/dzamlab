@@ -1,9 +1,9 @@
 ---
 title: "10 · Rủi ro và chi phí kỳ vọng"
-description: "Tính tiền cho sự cố hiếm: tần suất nhân thiệt hại, đuôi dày, FMEA có cột tiền, và giá trị của việc giảm rủi ro"
+description: "Tính tiền cho sự cố hiếm: tần suất nhân thiệt hại, đuôi dày, FMEA có cột tiền, phụ thuộc một hãng, và giá trị của việc giảm rủi ro"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "10"
 ---
 

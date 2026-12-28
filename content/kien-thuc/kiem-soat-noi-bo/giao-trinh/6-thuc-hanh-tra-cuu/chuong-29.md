@@ -3,7 +3,7 @@ title: "29 · Ngân hàng câu hỏi và tài liệu"
 description: "Tài liệu nền nên đọc cùng, bản đồ đối chiếu, nguồn số liệu và toàn bộ trắc nghiệm"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "29"
 ---
 

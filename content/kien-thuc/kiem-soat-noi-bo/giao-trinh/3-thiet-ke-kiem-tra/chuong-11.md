@@ -1,9 +1,9 @@
 ---
 title: "11 · Tách vai và phân quyền"
-description: "Bốn chức năng phải tách, bảng xung đột vai, hạn mức duyệt, và cách làm khi thiếu người"
+description: "Bốn chức năng phải tách, bảng xung đột vai, hạn mức duyệt và giảm giá, cách làm khi thiếu người"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "11"
 ---
 

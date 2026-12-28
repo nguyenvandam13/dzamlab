@@ -1,9 +1,9 @@
 ---
-title: "05 · Hóa chất và vật tư trên một kết quả"
-description: "Từ giá hộp kit đến chi phí thật trên một kết quả: nội kiểm, hiệu chuẩn, chạy lại, thể tích chết, hết hạn"
+title: "05 · Giá vốn nhập kho"
+description: "Từ giá hãng đến giá vốn trong kho: điều kiện giao hàng, cước lạnh, thông quan, tỷ giá, hao hỏng, hàng tặng"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "05"
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: "11 · Đọc nghiên cứu chi phí chất lượng"
-description: "Năm nghiên cứu và nguồn thực tế: họ đo gì, bỏ gì, và mang về dùng được phần nào"
+description: "Sáu nguồn thật: thiết bị y tế, dịch vụ kỹ thuật, bảo hành, kho vận, phòng xét nghiệm; họ đo gì, bỏ gì, và mang về dùng được phần nào"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "11"
 ---
 

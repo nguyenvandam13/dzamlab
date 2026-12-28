@@ -1,9 +1,9 @@
 ---
-title: "25 · Bốn ca thật về lỗi bên ngoài"
-description: "NID và Quest, Magellan, Immensa, Philips Respironics: chuỗi sự kiện, số tiền và bài học cho phòng xét nghiệm"
+title: "25 · Bốn ca thật nhìn từ công ty phân phối"
+description: "Áo mổ Cardinal Health, xét nghiệm chì Magellan, máy thở Philips, sự cố mạng Henry Schein: chuỗi sự kiện, số tiền và việc công ty phân phối phải làm được"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "25"
 ---
 

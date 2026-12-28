@@ -1,9 +1,9 @@
 ---
-title: "Kinh tế học chất lượng cho dịch vụ xét nghiệm"
-description: "Giáo trình tự học chi phí chất lượng (Cost of Quality) cho dịch vụ xét nghiệm: bốn ngăn chi phí, đo bằng tiền, tìm chỗ mất tiền, quyết định và triển khai (cần đăng nhập)."
+title: "Kinh tế học chất lượng cho công ty phân phối thiết bị y tế"
+description: "Giáo trình tự học chi phí chất lượng (Cost of Quality) cho công ty phân phối thiết bị y tế: bốn ngăn chi phí, đo bằng tiền, tìm chỗ mất tiền, quyết định và triển khai (cần đăng nhập)."
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 ---
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -17,7 +17,7 @@ cap-nhat: 2026-12-27
 - [Phần I · Nền tảng](/kien-thuc/cost-of-quality/giao-trinh/1-nen-tang/)
 - [Phần II · Đo bằng tiền](/kien-thuc/cost-of-quality/giao-trinh/2-do-bang-tien/)
 - [Phần III · Chỗ tiền mất](/kien-thuc/cost-of-quality/giao-trinh/3-cho-tien-mat/)
-- [Phần IV · Kỹ thuật mới](/kien-thuc/cost-of-quality/giao-trinh/4-ky-thuat-moi/)
+- [Phần IV · Kỹ thuật mới và giá](/kien-thuc/cost-of-quality/giao-trinh/4-ky-thuat-moi/)
 - [Phần V · Quyết định và triển khai](/kien-thuc/cost-of-quality/giao-trinh/5-quyet-dinh-trien-khai/)
 - [Phần VI · Thực hành và tra cứu](/kien-thuc/cost-of-quality/giao-trinh/6-thuc-hanh-tra-cuu/)
 

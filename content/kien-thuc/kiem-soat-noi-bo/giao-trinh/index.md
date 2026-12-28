@@ -1,9 +1,9 @@
 ---
-title: "Kiểm soát nội bộ và quản trị rủi ro cho dịch vụ xét nghiệm"
-description: "Giáo trình tự học kiểm soát nội bộ và quản trị rủi ro cho dịch vụ xét nghiệm: COSO, ba tuyến, đo rủi ro bằng tiền, kiểm soát từng chu trình (cần đăng nhập)."
+title: "Kiểm soát nội bộ và quản trị rủi ro cho công ty nhập khẩu, phân phối thiết bị y tế"
+description: "Giáo trình tự học kiểm soát nội bộ và quản trị rủi ro cho công ty nhập khẩu, phân phối thiết bị y tế: COSO, ba tuyến, đo rủi ro bằng tiền, kiểm soát từng chu trình (cần đăng nhập)."
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 ---
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">

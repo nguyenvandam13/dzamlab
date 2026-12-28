@@ -1,9 +1,9 @@
 ---
-title: "07 · Phân bổ chi phí chung"
-description: "Chọn tiêu thức, chia 600 triệu đồng chi phí chung về bốn nhóm, so ba cách và thấy kết quả đổi thế nào"
+title: "07 · Phân bổ và chi phí phục vụ khách hàng"
+description: "Chia 48 tỷ đồng định phí về năm dòng hàng; tính chi phí theo hoạt động và theo thời gian; hai khách cùng doanh thu, một lãi một lỗ"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "07"
 ---
 

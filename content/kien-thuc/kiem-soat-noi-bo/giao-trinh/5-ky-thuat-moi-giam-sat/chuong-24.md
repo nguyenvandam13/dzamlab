@@ -1,9 +1,9 @@
 ---
 title: "24 · Báo cáo rủi ro và lộ trình 12 tháng"
-description: "Một trang mỗi quý cho lãnh đạo, năm giai đoạn triển khai theo COSO, và cách giữ chương trình sống"
+description: "Một trang mỗi quý cho hội đồng, năm giai đoạn triển khai theo COSO, và cách giữ chương trình sống"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "24"
 ---
 

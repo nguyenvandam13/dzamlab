@@ -1,9 +1,9 @@
 ---
-title: "21 · Kiểm soát khi triển khai NGS"
-description: "Rủi ro mới mà quy trình cũ không chặn được, định danh mẫu bằng SNP, nhiễm chéo, phiên bản phần mềm, và cổng kiểm soát trước ngày mở"
+title: "21 · Đưa dòng sản phẩm mới vào phân phối: NGS"
+description: "Rủi ro mà quy trình bán hóa chất cũ không chặn được, sáu cổng trước ngày bán, và cách dừng một dự án đã lỡ yêu"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "21"
 ---
 

@@ -1,9 +1,9 @@
 ---
-title: "23 · Tồn kho hóa chất"
-description: "Điểm đặt hàng, tồn an toàn, lượng đặt kinh tế và giới hạn do hạn dùng, phân loại ABC, hủy hàng"
+title: "23 · Tồn kho hàng nhập khẩu"
+description: "Chi phí giữ hàng, điểm đặt hàng khi chờ 60 ngày, tồn đệm, MOQ và hạn dùng, hàng hủy, hai kho trong một nhóm"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "23"
 ---
 

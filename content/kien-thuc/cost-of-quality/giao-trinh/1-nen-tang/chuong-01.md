@@ -3,7 +3,7 @@ title: "01 · Chất lượng tốn tiền hay kiếm tiền"
 description: "Chi phí chất lượng là gì, vì sao phải đổi lỗi ra tiền, ba người đặt nền: Juran, Feigenbaum, Crosby"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "01"
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: "02 · Bốn ngăn chi phí chất lượng"
-description: "Phòng ngừa, đánh giá, lỗi bên trong, lỗi bên ngoài; hai câu hỏi để xếp ngăn; xếp 32 khoản của phòng xét nghiệm"
+description: "Phòng ngừa, đánh giá, lỗi bên trong, lỗi bên ngoài; hai câu hỏi để xếp ngăn; xếp 32 khoản của công ty phân phối"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "02"
 ---
 

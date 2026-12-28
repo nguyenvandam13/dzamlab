@@ -1,9 +1,9 @@
 ---
-title: "13 · Trước xét nghiệm: đồng tiền phòng ngừa đầu tiên"
-description: "Từ chỉ định đến lúc mẫu lên máy: lỗi nào nhiều, sửa bằng gì, và tính tiền cho tập huấn, mã vạch, chỉ định điện tử"
+title: "13 · Đặt hàng và nhập khẩu: đồng tiền phòng ngừa đầu tiên"
+description: "Dự báo theo số test thật, tồn kho an toàn, hạn dùng khi hãng giao, hồ sơ nhập khẩu, và thay đổi từ hãng"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "13"
 ---
 

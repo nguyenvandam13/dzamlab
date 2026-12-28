@@ -1,9 +1,9 @@
 ---
-title: "19 · Ngân sách thẩm định và giai đoạn khởi động"
-description: "Chi phí trước mẫu đầu tiên, ngân sách thẩm định NGS, tiền âm sâu nhất, tuyển người và công nhận"
+title: "19 · Tiền ra trước, doanh thu về sau"
+description: "Đáy dòng tiền, vốn lưu động nuốt tiền thế nào, tám cách làm đáy nông hơn, cấp tiền theo chặng"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "19"
 ---
 

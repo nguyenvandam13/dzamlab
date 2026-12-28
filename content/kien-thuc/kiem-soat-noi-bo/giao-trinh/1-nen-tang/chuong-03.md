@@ -1,9 +1,9 @@
 ---
 title: "03 · Quản trị rủi ro và khẩu vị rủi ro"
-description: "ISO 31000, COSO ERM và ISO 22367; tách rủi ro người bệnh với rủi ro kinh doanh; đặt mức chấp nhận trước khi đo"
+description: "ISO 31000, COSO ERM và ISO 14971; tách rủi ro cho người bệnh với rủi ro kinh doanh; đặt mức chấp nhận trước khi đo"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "03"
 ---
 

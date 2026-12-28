@@ -1,9 +1,9 @@
 ---
-title: "01 · Kế toán quản trị giúp gì khi quản lý dịch vụ xét nghiệm"
-description: "Kế toán quản trị khác kế toán tài chính, ba việc của nhà quản lý, vì sao lãi chung không cho biết xét nghiệm nào lỗ"
+title: "01 · Kế toán quản trị giúp gì ở công ty thiết bị y tế"
+description: "Kế toán quản trị khác kế toán tài chính, ba việc của nhà quản lý, vì sao doanh thu tăng mà lãi không tăng"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "01"
 ---
 

@@ -1,9 +1,9 @@
 ---
-title: "20 · Rủi ro, kịch bản và theo dõi sau triển khai"
-description: "Bảng rủi ro có số tiền, cây quyết định, mốc 3–6–12 tháng, điểm dừng, bài học từ dự án"
+title: "20 · Rủi ro, kịch bản và mốc dừng"
+description: "Độ nhạy từng giả định, bốn kịch bản có xác suất, giá của thông tin, bảng theo dõi và quy tắc dừng đã hứa trước"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "20"
 ---
 

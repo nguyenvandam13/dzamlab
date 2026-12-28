@@ -1,9 +1,9 @@
 ---
 title: "04 · Hành vi chi phí và cách ước lượng"
-description: "Tách phần cố định và biến đổi bằng ba cách; phạm vi phù hợp; đọc R² và giá trị lệch"
+description: "Tách phần cố định và biến đổi của chi phí giao hàng, dịch vụ; ba cách ước lượng; đọc R² và giá trị lệch"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "04"
 ---
 

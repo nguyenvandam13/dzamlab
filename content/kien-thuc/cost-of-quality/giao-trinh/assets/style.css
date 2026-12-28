@@ -42,6 +42,16 @@
 .gt-kh .khach{--k:#96621a}
 .gt-kh .tukt{--k:var(--v405)}
 .gt-kh .nghiencuu{--k:#475a63}
+.gt-kh .canh{--k:#8a4b2f;background:#fcf8f3;border-color:#e8d9c8}
+.gt-kh .mau{--k:#42545c;background:#fff;border:2px solid #b9c6cb;border-radius:3px;box-shadow:0 2px 0 #dfe7e9}
+.gt-kh .bai{--k:#2f6f86;background:#f4f9fb}
+.gt-kh .goc{--k:#5a5f8a}
+.gt-kh .goc>ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.gt-kh .goc>ul li{margin:0;background:var(--bg);border-radius:7px;padding:11px 14px}
+.gt-kh .goc>ul li b:first-child{display:block;color:var(--accent)}
+.gt-kh .simbox{overflow-x:auto}
+.gt-kh .simbox svg{display:block;width:100%;min-width:600px;height:auto;margin-top:12px}
+.gt-kh .calc input[type=range]{padding:0}
 .gt-kh .formula .kh{font-size:15px;color:var(--soft)}
 .gt-kh .formula .kh ul{margin:4px 0 10px}
 .gt-kh .formula .eq{font-size:18px;text-align:center;padding:13px;background:var(--bg);border-radius:7px;overflow-x:auto}
@@ -115,3 +125,8 @@
 .gt-kh .gt-bar{display:flex;justify-content:flex-end;gap:10px;font-size:13px;color:var(--soft);margin:0 0 6px}
 #gt-tip{z-index:1000;font-family:"IBM Plex Sans",system-ui,sans-serif;pointer-events:none}
 @media(max-width:900px){.gt-kh{padding:14px 14px 24px}}
+/* Phiếu dạng nhật ký máy có nền tối: trả lại chữ sáng mà các dòng trên đã đổi */
+.gt-kh .dk.log td,.gt-kh .dk.log th,.gt-kh .dk.log li,.gt-kh .dk.log p{color:#dfe8ea}
+/* Quartz vẽ lại ô đánh dấu và kéo lệch sang trái */
+.gt-kh input[type=checkbox]{appearance:auto;margin:3px 4px;transform:none;position:static;vertical-align:middle}
+.gt-kh input[type=checkbox]::after{content:none}

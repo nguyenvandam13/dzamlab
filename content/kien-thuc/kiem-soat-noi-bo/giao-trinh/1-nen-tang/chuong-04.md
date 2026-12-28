@@ -1,9 +1,9 @@
 ---
 title: "04 · Ba tuyến và ai làm gì"
-description: "Mô hình ba tuyến của IIA, bảng vai trò RACI, và cách làm khi phòng chỉ có vài người"
+description: "Mô hình ba tuyến của IIA, bảng vai trò RACI, và cách làm khi công ty chỉ có vài chục người"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "04"
 ---
 

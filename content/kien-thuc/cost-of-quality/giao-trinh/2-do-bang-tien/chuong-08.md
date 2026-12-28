@@ -1,9 +1,9 @@
 ---
 title: "08 · Chi phí lỗi bên trong"
-description: "Lấy lại mẫu, chạy lại, hóa chất hủy, máy dừng, điều tra sự cố: cách tính từng khoản và chỗ hay tính sai"
+description: "Hàng hết hạn, lệch nhiệt, giao gấp, bay gấp, sửa hồ sơ nhập khẩu, soạn sai: cách tính từng khoản và chỗ hay tính sai"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "08"
 ---
 

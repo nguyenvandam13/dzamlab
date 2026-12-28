@@ -1,9 +1,9 @@
 ---
 title: "20 · Liên tục hoạt động khi có sự cố"
-description: "Phân tích tác động, RTO và RPO, quy trình giấy, tồn đọng sau phục hồi, và diễn tập"
+description: "Phân tích tác động, RTO và RPO, giao hàng bằng giấy, tồn đọng sau phục hồi, và diễn tập"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "20"
 ---
 

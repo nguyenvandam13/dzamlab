@@ -3,7 +3,7 @@ title: "03 · Các mô hình khác và cách chọn"
 description: "Mô hình Crosby, chi phí theo quá trình, chi phí cơ hội, và ABC; khi nào dùng cách nào"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "03"
 ---
 

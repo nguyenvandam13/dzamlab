@@ -3,7 +3,7 @@ title: "04 · Đường cong chi phí và mức chất lượng nên chọn"
 description: "Mức tối ưu cổ điển, cách nhìn mới, quy tắc 1:10:100, và khi nào không được dùng bài toán tối ưu"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "04"
 ---
 

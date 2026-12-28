@@ -1,9 +1,9 @@
 ---
 title: "06 · Nhận diện rủi ro và viết sổ rủi ro"
-description: "Đi theo dòng mẫu và dòng tiền, viết rủi ro thành câu ba phần, và dựng sổ rủi ro mười dòng"
+description: "Đi theo ba dòng hàng, tiền, giấy tờ; viết rủi ro thành câu ba phần; dựng sổ rủi ro mười hai dòng cho một nhà phân phối"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "06"
 ---
 

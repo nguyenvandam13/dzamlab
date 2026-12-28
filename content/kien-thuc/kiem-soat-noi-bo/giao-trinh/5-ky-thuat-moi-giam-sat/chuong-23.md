@@ -3,7 +3,7 @@ title: "23 · Kiểm toán nội bộ và phân tích dữ liệu"
 description: "Lập kế hoạch theo rủi ro, làm một cuộc kiểm toán trong hai tuần, quét toàn bộ giao dịch, và xử lý khi nghi gian lận"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "23"
 ---
 

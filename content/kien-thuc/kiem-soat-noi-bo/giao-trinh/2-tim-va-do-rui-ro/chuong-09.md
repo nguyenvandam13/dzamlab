@@ -3,7 +3,7 @@ title: "09 · Xử lý rủi ro và chỉ số cảnh báo"
 description: "Bốn cách xử lý, biện pháp nào đáng tiền, bảo hiểm làm được gì, và các chỉ số báo trước khi vượt ngưỡng"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "09"
 ---
 

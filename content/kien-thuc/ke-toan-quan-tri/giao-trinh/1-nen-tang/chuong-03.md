@@ -1,9 +1,9 @@
 ---
 title: "03 · Phân loại chi phí"
-description: "Trực tiếp và gián tiếp, biến đổi và cố định, chi phí chìm, chi phí cơ hội; xếp loại 24 khoản chi của phòng xét nghiệm"
+description: "Trực tiếp và gián tiếp, biến đổi và cố định, chi phí chìm, chi phí cơ hội; xếp loại 24 khoản chi của công ty phân phối"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "03"
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: "12 · Lưu đồ và ma trận rủi ro – kiểm soát"
-description: "Vẽ chu trình, đi cùng một giao dịch từ đầu đến cuối, và lập bảng nối rủi ro với chốt"
+description: "Vẽ chu trình, đi cùng một đơn hàng từ đầu đến cuối, và lập bảng nối rủi ro với chốt"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "12"
 ---
 

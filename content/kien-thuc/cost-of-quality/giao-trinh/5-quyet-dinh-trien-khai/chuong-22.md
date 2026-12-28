@@ -1,9 +1,9 @@
 ---
 title: "22 · Chọn việc, làm và kiểm chứng"
-description: "Pareto theo tiền, lỗi mãn tính và đột xuất, vòng cải tiến, và cách chứng minh kết quả không phải do may mắn"
+description: "Pareto theo tiền, lỗi mãn tính và đột xuất, thử ở một miền trước, và cách biết kết quả không phải do may mắn"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "22"
 ---
 

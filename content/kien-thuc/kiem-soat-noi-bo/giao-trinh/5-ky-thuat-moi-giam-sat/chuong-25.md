@@ -1,9 +1,9 @@
 ---
 title: "25 · Bốn ca thật"
-description: "Synnovis, Bio-Rad, phòng xét nghiệm của Theranos và vụ hóa chất ở Cần Thơ: chốt nào thiếu, tín hiệu nào đã có"
+description: "Bio-Rad, Philips Trung Quốc, Henry Schein và một vụ đang điều tra ở Việt Nam: chốt nào thiếu, tín hiệu nào đã có, áp vào công ty mình ra sao"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "25"
 ---
 

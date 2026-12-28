@@ -1,9 +1,9 @@
 ---
-title: "19 · Thẩm định là khoản phòng ngừa"
-description: "Thẩm định bao nhiêu là đủ, quy tắc số ba, giá của việc thẩm định thiếu, và đổi thông tin ra tiền"
+title: "19 · Nghiệm thu và thẩm định là khoản phòng ngừa"
+description: "Khảo sát, IQ, OQ, PQ, hỗ trợ khách thẩm định bao nhiêu là đủ, quy tắc số ba, và giá của việc nghiệm thu vội"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "19"
 ---
 

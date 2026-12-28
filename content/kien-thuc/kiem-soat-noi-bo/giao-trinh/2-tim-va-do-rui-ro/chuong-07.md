@@ -3,7 +3,7 @@ title: "07 · Ma trận rủi ro và giới hạn của nó"
 description: "Chấm điểm khả năng và mức độ, đặt thang có số, và biết khi nào ma trận xếp hạng sai"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "07"
 ---
 

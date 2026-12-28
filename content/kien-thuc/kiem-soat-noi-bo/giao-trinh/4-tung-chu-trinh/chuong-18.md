@@ -1,9 +1,9 @@
 ---
-title: "18 · LIS và kiểm soát công nghệ"
-description: "Quyền truy cập, thay đổi cấu hình, sao lưu, log, bảng tính, và kiểm soát AI"
+title: "18 · Phần mềm và kiểm soát công nghệ"
+description: "Quyền truy cập, thay đổi bảng giá, sao lưu, nhật ký, chỗ nối giữa các hệ thống, bảng tính, và AI viết hồ sơ thầu"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "18"
 ---
 

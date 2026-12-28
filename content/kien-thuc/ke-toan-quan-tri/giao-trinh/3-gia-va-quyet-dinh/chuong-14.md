@@ -1,9 +1,9 @@
 ---
-title: "14 · Quyết định ngắn hạn bằng thông tin thích hợp"
-description: "Làm tại chỗ hay gửi mẫu, nhận đơn giá thấp, bỏ hay giữ một xét nghiệm, làm lại hay hủy"
+title: "14 · Tính giá dự thầu"
+description: "Dựng giá từ dưới lên, xác suất trúng, giá công khai lan sang khách khác, mua theo số lượng dịch vụ kỹ thuật"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "14"
 ---
 

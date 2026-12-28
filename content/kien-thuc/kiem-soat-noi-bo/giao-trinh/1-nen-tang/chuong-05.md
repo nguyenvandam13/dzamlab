@@ -1,9 +1,9 @@
 ---
 title: "05 · Vì sao kiểm soát thất bại"
-description: "Tam giác gian lận, ba loại gian lận, thông đồng và lãnh đạo vượt quyền, đọc số liệu ACFE 2026"
+description: "Tam giác gian lận, ba loại gian lận, thông đồng và lãnh đạo vượt quyền, ca thật của người bán thiết bị y tế"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "05"
 ---
 

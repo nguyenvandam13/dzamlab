@@ -1,9 +1,9 @@
 ---
 title: "02 · Đọc ba báo cáo tài chính"
-description: "Kết quả kinh doanh, bảng cân đối, dòng tiền; đọc số thật của Roche Diagnostics và Abbott"
+description: "Kết quả kinh doanh, bảng cân đối, dòng tiền của một công ty phân phối; đọc số thật của JVC, Armephaco, AddLife, DKSH"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "02"
 ---
 

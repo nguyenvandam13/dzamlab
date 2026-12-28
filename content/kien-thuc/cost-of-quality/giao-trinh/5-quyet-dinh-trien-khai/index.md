@@ -10,7 +10,7 @@ Hồ sơ đầu tư, chọn việc và kiểm chứng, báo cáo cho lãnh đạ
 - [22 · Chọn việc, làm và kiểm chứng](/kien-thuc/cost-of-quality/giao-trinh/5-quyet-dinh-trien-khai/chuong-22)
 - [23 · Báo cáo chi phí chất lượng cho lãnh đạo](/kien-thuc/cost-of-quality/giao-trinh/5-quyet-dinh-trien-khai/chuong-23)
 - [24 · Triển khai chương trình 12 tháng](/kien-thuc/cost-of-quality/giao-trinh/5-quyet-dinh-trien-khai/chuong-24)
-- [25 · Bốn ca thật về lỗi bên ngoài](/kien-thuc/cost-of-quality/giao-trinh/5-quyet-dinh-trien-khai/chuong-25)
+- [25 · Bốn ca thật nhìn từ công ty phân phối](/kien-thuc/cost-of-quality/giao-trinh/5-quyet-dinh-trien-khai/chuong-25)
 
 Nội dung từng chương cần đăng nhập email.
 

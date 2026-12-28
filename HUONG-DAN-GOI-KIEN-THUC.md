@@ -19,7 +19,7 @@ content/kien-thuc/<goi>/
 - **Thứ tự đọc**: cây mục lục xếp các mục có tên bắt đầu bằng số theo số đó (cấu hình `sortFn` của explorer trong `quartz.config.yaml`); mục khác xếp theo tiêu đề. Đặt tên thư mục phần là `1-…`, `2-…` để giữ đúng thứ tự.
 - **Tiêu đề chương**: `"<số chương> · <tên chương>"`, ví dụ `"05 · Kaluza C toàn tập"`.
 - Đã xuất bản thì không đổi tên file/thư mục (đổi tên làm hỏng liên kết).
-- Thêm gói mới: tạo thư mục, viết `index.md` của gói, thêm một dòng vào bảng "Các gói hiện có" trong `content/kien-thuc/index.md`.
+- Thêm gói mới: tạo thư mục, viết `index.md` của gói, thêm một dòng vào bảng "Các gói hiện có" trong `content/kien-thuc/index.md`. Thêm một dòng vào `GOI` trong `quartz/components/dzamlab/site.ts` và một hình nền trong suốt `quartz/static/hinh/<slug gói>.webp` để gói hiện trên menu và trang chủ (thiếu hai việc này gói vẫn đọc được, chỉ không có thẻ riêng); màu nền thẻ đặt trong `quartz/styles/dzamlab.scss`.
 
 ## Giáo trình có phần tương tác (hình vẽ, trắc nghiệm, tra thuật ngữ)
 

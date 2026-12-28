@@ -1,5 +1,5 @@
 ---
-title: Cost of Quality
+title: Cost of Quality (chi phí chất lượng)
 description: Gói kiến thức chi phí chất lượng cho công ty phân phối thiết bị y tế — giáo trình 29 chương (cần đăng nhập).
 tags: [cost-of-quality]
 ---

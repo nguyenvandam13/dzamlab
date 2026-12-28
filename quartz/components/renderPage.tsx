@@ -14,6 +14,10 @@ import { GlobalConfiguration, SidebarModes } from "../cfg"
 import { i18n } from "../i18n"
 import { styleText } from "util"
 import { resolveFrame } from "./frames"
+import { HomeFrame } from "./frames/HomeFrame"
+import { HubFrame } from "./frames/HubFrame"
+import { SiteNav } from "./dzamlab/SiteNav"
+import { HINH_MUC, mucCua } from "./dzamlab/site"
 import type { PageTreeTransforms, TreeTransform } from "../plugins/types"
 import { createIdScopes, scopeTranscludedIds, sliceWithFootnotes } from "./transcludeScope"
 import type { BuildCtx } from "../util/ctx"
@@ -390,7 +394,8 @@ export function renderPage(
     sidebars,
   } = components
   const Body = BodyConstructor()
-  const frame = resolveFrame(frameName)
+  // DzamLab: trang chủ và các trang mục có khung riêng, các trang khác theo cấu hình
+  const frame = slug === "index" ? HomeFrame : slug in HINH_MUC ? HubFrame : resolveFrame(frameName)
 
   const lang = componentData.fileData.frontmatter?.lang ?? cfg.locale?.split("-")[0] ?? "en"
   const direction = i18n(cfg.locale).direction ?? "ltr"
@@ -403,15 +408,16 @@ export function renderPage(
   const doc = (
     <html lang={lang} dir={direction}>
       <Head {...componentData} />
-      <body data-slug={slug} data-basepath={basePath}>
+      <body data-slug={slug} data-basepath={basePath} data-muc={mucCua(slug)}>
         {frame.css && <style dangerouslySetInnerHTML={{ __html: frame.css }} />}
+        <SiteNav componentData={componentData} header={header} />
         <div id="quartz-root" class="page" data-frame={frame.name}>
           <Body {...componentData}>
             {[
               frame.render({
                 componentData,
                 head: Head,
-                header,
+                header: [], // các nút của header nằm trên SiteNav
                 beforeBody,
                 pageBody: Content,
                 afterBody,

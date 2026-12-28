@@ -1,9 +1,9 @@
 ---
-title: "12 · Chi phí – khối lượng – lợi nhuận"
-description: "Lãi trên biến phí, hòa vốn, biên an toàn, đòn bẩy hoạt động cho một xét nghiệm, một máy và cả phòng"
+title: "12 · Hòa vốn, vùng an toàn và đòn bẩy"
+description: "Bao nhiêu doanh thu thì đủ nuôi bộ máy; cơ cấu hàng đổi thì điểm hòa vốn đổi; giảm giá 3% phải bán thêm bao nhiêu"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "12"
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: "25 · Chỉ số, chi phí chất lượng và báo cáo một trang"
-description: "Chọn ít chỉ số đúng, tính chi phí chất lượng, trình bày cho lãnh đạo trong một trang"
+description: "Chọn mười hai con số, tính tiền của việc làm sai, dựng trang báo cáo giúp ra quyết định"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "25"
 ---
 

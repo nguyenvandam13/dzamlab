@@ -3,7 +3,7 @@ title: "05 · Chi phí ẩn và ba loại tiền"
 description: "Tảng băng chi phí lỗi; tách tiền mặt, năng lực và cơ hội; phần nào thật sự vào lợi nhuận"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "05"
 ---
 

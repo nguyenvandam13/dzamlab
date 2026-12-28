@@ -1,9 +1,9 @@
 ---
-title: "16 · Nút cổ chai và chọn tổ hợp xét nghiệm"
-description: "Tìm nguồn lực giới hạn, xếp hạng theo lãi trên một giờ máy, và cách nới nút cổ chai"
+title: "16 · Quyết định ngắn hạn: nhận hay bỏ, làm hay thuê, ưu tiên cái gì"
+description: "Chỉ tính phần thay đổi; bỏ dòng thương mại; đơn giá thấp; thuê ngoài kỹ thuật; hàng cận hạn; chia nguồn lực có hạn"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "16"
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: "22 · Phân tích chênh lệch"
-description: "Tách phần vượt thành sản lượng, giá và mức dùng; tìm nguyên nhân; viết lời giải thích"
+description: "Doanh thu tăng mà lãi gộp giảm: tách thành giá bán, giá vốn, tỷ giá, lượng, cơ cấu hàng"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "22"
 ---
 

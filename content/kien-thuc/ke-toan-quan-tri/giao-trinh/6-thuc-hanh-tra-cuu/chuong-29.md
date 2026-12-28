@@ -3,7 +3,7 @@ title: "29 · Ngân hàng câu hỏi và tài liệu"
 description: "Toàn bộ trắc nghiệm gom một chỗ, bảng đối chiếu với ACCA-X và OpenStax, nguồn số liệu"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "29"
 ---
 

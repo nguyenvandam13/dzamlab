@@ -1,9 +1,9 @@
 ---
-title: "13 · Định giá dịch vụ xét nghiệm"
-description: "Sàn giá, trần giá, năm cách đặt giá, chiết khấu, gói xét nghiệm và phương pháp chi phí theo Thông tư 21/2024/TT-BYT"
+title: "13 · Định giá, chiết khấu và giá thật sự thu được"
+description: "Ba cách đặt giá, bốn mức sàn, thác giá từ niêm yết đến tiền vào túi, quy tắc duyệt chiết khấu"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "13"
 ---
 

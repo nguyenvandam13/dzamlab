@@ -1,9 +1,9 @@
 ---
-title: "27 · Khung pháp lý và chuẩn liên quan"
-description: "Văn bản Việt Nam về kiểm soát nội bộ, kiểm toán nội bộ, dữ liệu cá nhân, chống tham nhũng; COSO, IIA, ISO"
+title: "27 · Khung pháp lý cho nhà nhập khẩu, phân phối"
+description: "Số lưu hành, điều kiện mua bán, hồ sơ phải lưu, sự cố và thu hồi, giá, đấu thầu, kế toán, dữ liệu, chống tham nhũng; COSO, IIA, chuẩn phân phối"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "27"
 ---
 

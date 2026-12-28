@@ -1,9 +1,9 @@
 ---
-title: "09 · Các phương pháp tính giá thành"
-description: "Theo công việc, theo mẻ, theo quá trình, theo dịch vụ; giá thành toàn bộ và giá thành biến đổi; giá thành định mức"
+title: "09 · Kinh tế học của một máy đặt"
+description: "Bao nhiêu test một tháng thì đáng đặt máy, tiền thật bỏ ra, thời gian thu hồi, danh mục 60 máy, khi nào rút máy"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "09"
 ---
 

@@ -3,7 +3,7 @@ title: "10 · Các loại chốt kiểm soát và cách thiết kế"
 description: "Ngăn ngừa, phát hiện, khắc phục; tay và tự động; viết một chốt đủ sáu yếu tố; bỏ chốt vô ích"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "10"
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: "23 · Báo cáo chi phí chất lượng cho lãnh đạo"
-description: "Một trang mỗi tháng, từ ngôn ngữ phòng xét nghiệm sang ngôn ngữ tiền, và cách trả lời năm câu hỏi khó"
+description: "Một trang mỗi tháng, từ ngôn ngữ kỹ thuật sang ngôn ngữ tiền, báo cáo quý gửi khách, và cách trả lời sáu câu hỏi khó"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "23"
 ---
 

@@ -3,7 +3,7 @@ title: "26 · Dự án cuối khóa"
 description: "Rà một chu trình thật từ đầu đến cuối bằng file Excel đi kèm và viết báo cáo một trang"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "26"
 ---
 

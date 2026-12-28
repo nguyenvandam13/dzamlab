@@ -1,9 +1,9 @@
 ---
 title: "27 · Khung pháp lý và chuẩn liên quan"
-description: "Văn bản Việt Nam về chất lượng xét nghiệm, liên thông kết quả, ISO 15189, và hướng dẫn quốc tế về chi phí chất lượng"
+description: "Nghị định 98/2021 và các lần sửa đổi, điều kiện mua bán, hồ sơ sau bán, xử lý thiết bị có lỗi, ISO 13485, và quy định mà khách hàng của ta phải theo"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "27"
 ---
 

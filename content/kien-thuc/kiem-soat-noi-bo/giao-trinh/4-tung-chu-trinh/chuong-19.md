@@ -1,9 +1,9 @@
 ---
-title: "19 · Dữ liệu người bệnh và an ninh mạng"
-description: "Luật Bảo vệ dữ liệu cá nhân, dữ liệu gen, kịch bản mã độc, và 72 giờ đầu sau khi lộ dữ liệu"
+title: "19 · Dữ liệu và an ninh mạng"
+description: "Dữ liệu người bệnh lọt vào công ty bán máy bằng đường nào, luật nói gì, một đêm mã độc, và 72 giờ đầu"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "19"
 ---
 

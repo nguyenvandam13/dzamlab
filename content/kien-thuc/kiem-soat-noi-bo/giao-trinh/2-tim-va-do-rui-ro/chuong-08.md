@@ -3,7 +3,7 @@ title: "08 · Đo rủi ro bằng tiền"
 description: "Hỏi ý kiến thành khoảng, tổn thất kỳ vọng, mô phỏng Monte Carlo, và câu trả lời cho “năm xấu thì mất bao nhiêu”"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "08"
 ---
 

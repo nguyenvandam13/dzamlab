@@ -1,9 +1,9 @@
 ---
-title: "17 · Thẩm định đầu tư"
-description: "Dòng tiền, chiết khấu, NPV, IRR, thời gian hoàn vốn, độ nhạy, áp dụng cho dự án NGS 5 năm"
+title: "17 · Thẩm định khoản đầu tư"
+description: "Giá trị tiền theo thời gian, NPV, IRR, thời gian thu hồi; kho lạnh riêng; máy đặt; tỉ lệ chiết khấu lấy từ đâu"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "17"
 ---
 

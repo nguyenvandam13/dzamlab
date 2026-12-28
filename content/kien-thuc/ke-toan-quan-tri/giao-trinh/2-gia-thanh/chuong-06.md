@@ -1,9 +1,9 @@
 ---
-title: "06 · Nhân công và thiết bị"
-description: "Đơn giá phút công, công suất thực hành, chi phí giờ máy, và cách xử lý thời gian nhàn rỗi"
+title: "06 · Chi phí kỹ thuật và ứng dụng"
+description: "Giá một giờ kỹ sư, giá một lượt đến khách, công suất thực hành, linh kiện, định giá hợp đồng bảo trì"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "06"
 ---
 

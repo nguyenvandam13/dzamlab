@@ -1,9 +1,9 @@
 ---
 title: "26 · Dự án cuối khóa"
-description: "Lập sổ chi phí chất lượng và một hồ sơ cải tiến thật bằng file Excel đi kèm"
+description: "Lập sổ chi phí chất lượng cho một công ty phân phối và một hồ sơ cải tiến bằng file Excel đi kèm"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "26"
 ---
 

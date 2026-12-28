@@ -1,9 +1,9 @@
 ---
-title: "08 · ABC và TDABC"
-description: "Tính giá thành theo hoạt động và theo thời gian; đường đi của một ống máu; phát hiện xét nghiệm ít mẫu nhưng tốn công"
+title: "08 · Giá của tiền: công nợ, tồn kho, tỷ giá"
+description: "Mỗi ngày khách trả chậm tốn bao nhiêu, chiết khấu trả sớm bao nhiêu là vừa, dự phòng nợ xấu, bảo lãnh, giới hạn tín dụng"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "08"
 ---
 

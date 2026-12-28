@@ -1,9 +1,9 @@
 ---
-title: "15 · Mua, thuê hay đặt máy"
-description: "So ba phương án trên tổng chi phí nhiều năm; cam kết sản lượng; bài toán của nhà cung cấp; đấu thầu theo số lượng dịch vụ kỹ thuật"
+title: "15 · Bán, cho thuê, đặt máy hay tính theo kết quả"
+description: "Thiết kế bốn đề nghị cho cùng một khách, chia rủi ro sản lượng, điều khoản bảo vệ"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "15"
 ---
 

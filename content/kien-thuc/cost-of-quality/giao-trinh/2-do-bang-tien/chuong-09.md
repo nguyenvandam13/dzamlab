@@ -1,9 +1,9 @@
 ---
 title: "09 · Chi phí lỗi bên ngoài"
-description: "Sửa báo cáo, khiếu nại, tiền không thu được, khách rời đi; cách ước lượng lãi mất mà không nói quá"
+description: "Quay lại lần hai, hóa chất bù, tiền về chậm, phạt, khiếu nại, khách rời đi; cách ước lượng lãi mất mà không nói quá"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "09"
 ---
 

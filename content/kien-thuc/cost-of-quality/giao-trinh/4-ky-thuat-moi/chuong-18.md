@@ -1,9 +1,9 @@
 ---
-title: "18 · Chi phí chất lượng của một mẫu NGS"
-description: "Tiền tích lũy qua từng bước, đặt điểm kiểm tra ở đâu, mẫu nào nên từ chối, và một mẫu NGS gánh bao nhiêu chi phí chất lượng"
+title: "18 · Chi phí chất lượng khi đưa NGS vào phòng của khách"
+description: "Một mẫu NGS gánh bao nhiêu chi phí chất lượng của ta, khách mất tiền ở bước nào, mẻ hỏng ai chịu, và cách giữ hóa chất đắt khỏi hết hạn"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "18"
 ---
 

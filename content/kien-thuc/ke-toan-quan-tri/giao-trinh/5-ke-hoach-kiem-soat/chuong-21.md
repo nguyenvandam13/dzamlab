@@ -1,9 +1,9 @@
 ---
-title: "21 · Dự toán"
-description: "Từ sản lượng đến tiền: dự toán sản lượng, hóa chất, nhân sự, máy, tiền mặt; dự toán linh hoạt"
+title: "21 · Dự toán năm"
+description: "Từ dự báo bán đến mua hàng, nhân sự, máy đặt, tiền; dự toán linh hoạt; hai công ty trong nhóm phải khớp nhau"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "21"
 ---
 

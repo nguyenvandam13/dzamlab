@@ -1,9 +1,9 @@
 ---
-title: "14 · Kinh tế học của nội kiểm"
-description: "Báo động giả, sigma của phương pháp, số lần nội kiểm có tổng chi phí thấp nhất, và cách giảm QC mà không tăng rủi ro"
+title: "14 · Kinh tế học của nội kiểm: của khách và của ta"
+description: "Vì sao khách gọi khi nội kiểm trượt, báo động giả, sigma, số lần nội kiểm hợp lý, đổi lô, và cách áp dụng cho báo động nhiệt độ của chính công ty"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "14"
 ---
 

@@ -1,4 +1,4 @@
-/* Mở giáo trình Kế toán quản trị cho dịch vụ xét nghiệm: đăng nhập email (Supabase, dùng chung với Theo dõi thị trường),
+/* Mở giáo trình Kế toán quản trị cho công ty nhập khẩu, thương mại thiết bị xét nghiệm: đăng nhập email (Supabase, dùng chung với Theo dõi thị trường),
    lấy khóa từ bảng giao_trinh_khoa (RLS: chỉ email trong nguoi_duyet), giải mã AES-GCM nội dung chương.
    Sinh tự động bởi tools/giao-trinh-khoa-hoc/build_site.py. */
 (function () {

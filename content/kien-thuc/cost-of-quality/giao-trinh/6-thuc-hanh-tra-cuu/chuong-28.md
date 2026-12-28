@@ -3,7 +3,7 @@ title: "28 · Từ điển thuật ngữ"
 description: "Mọi thuật ngữ của giáo trình, kèm tiếng Anh và chương xuất hiện"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "28"
 ---
 

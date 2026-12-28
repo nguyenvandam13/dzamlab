@@ -1,9 +1,9 @@
 ---
 title: "17 · Con người: đào tạo, quá tải và nghỉ việc"
-description: "Lỗi do người hay do điều kiện làm việc, chi phí của quá tải, chi phí thay một người, và tính tiền cho đào tạo"
+description: "Lỗi do người hay do cách sắp việc, dòng máy chỉ một người làm được, chi phí thay một kỹ sư, và tính tiền cho đào tạo, cả của ta lẫn của khách"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "17"
 ---
 

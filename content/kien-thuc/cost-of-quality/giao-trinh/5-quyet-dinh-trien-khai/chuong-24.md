@@ -1,9 +1,9 @@
 ---
 title: "24 · Triển khai chương trình 12 tháng"
-description: "Bắt đầu nhỏ, lịch theo quý, vai trò, bậc trưởng thành của Crosby, và vì sao nhiều chương trình chết sau sáu tháng"
+description: "Bắt đầu nhỏ, lịch theo quý, vai trò ở hai pháp nhân, bậc trưởng thành của Crosby, văn hóa công bằng, và vì sao nhiều chương trình chết sau sáu tháng"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "24"
 ---
 

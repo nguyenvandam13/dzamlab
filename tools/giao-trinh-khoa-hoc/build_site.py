@@ -23,35 +23,35 @@ SB_KEY = "sb_publishable_mv6eOpmhEliAEW1RkoYXiA_YZOAT-Jc"
 # Sáu phần của mỗi khóa: (thư mục, mô tả). Tên phần và số chương lấy từ data.js; thứ tự phải khớp.
 KHOA = {
     "ke-toan-quan-tri": {
-        "desc": "Giáo trình tự học kế toán quản trị cho dịch vụ xét nghiệm: chi phí, giá thành, định giá, đưa kỹ thuật mới vào, dự toán và kiểm soát (cần đăng nhập).",
+        "desc": "Giáo trình tự học kế toán quản trị cho công ty nhập khẩu, thương mại thiết bị xét nghiệm: giá vốn, máy đặt, định giá và dự thầu, đưa dòng hàng mới ra thị trường, dự toán và kiểm soát (cần đăng nhập).",
         "parts": [
-            ("1-nen-tang", "Kế toán quản trị giúp gì, đọc báo cáo tài chính, phân loại và ước lượng chi phí."),
-            ("2-gia-thanh", "Hóa chất, nhân công, thiết bị, phân bổ chi phí chung, ABC và TDABC, giá thành một mẫu NGS."),
-            ("3-gia-va-quyet-dinh", "Hòa vốn, định giá, quyết định ngắn hạn, mua thuê hay đặt máy, nút cổ chai, thẩm định đầu tư."),
-            ("4-ky-thuat-moi", "Hồ sơ đề xuất, ngân sách thẩm định, rủi ro và theo dõi sau triển khai."),
-            ("5-ke-hoach-kiem-soat", "Dự toán, phân tích chênh lệch, tồn kho, trung tâm trách nhiệm, chỉ số và báo cáo."),
+            ("1-nen-tang", "Kế toán quản trị giúp gì ở công ty thiết bị y tế, đọc báo cáo tài chính, phân loại và ước lượng chi phí."),
+            ("2-gia-thanh", "Giá vốn nhập kho, chi phí kỹ thuật, chi phí phục vụ khách, công nợ và tỷ giá, máy đặt, cách khách hàng tính giá thành."),
+            ("3-gia-va-quyet-dinh", "Hòa vốn, định giá và chiết khấu, giá dự thầu, bán hay đặt máy, quyết định ngắn hạn, thẩm định đầu tư."),
+            ("4-ky-thuat-moi", "Hồ sơ ra mắt dòng hàng mới, đáy dòng tiền, rủi ro, kịch bản và mốc dừng."),
+            ("5-ke-hoach-kiem-soat", "Dự toán năm, phân tích chênh lệch, tồn kho hàng nhập khẩu, trung tâm trách nhiệm, chỉ số và báo cáo."),
             ("6-thuc-hanh-tra-cuu", "Dự án cuối khóa, khung pháp lý, từ điển thuật ngữ, ngân hàng câu hỏi và tài liệu."),
         ],
     },
     "cost-of-quality": {
-        "desc": "Giáo trình tự học chi phí chất lượng (Cost of Quality) cho dịch vụ xét nghiệm: bốn ngăn chi phí, đo bằng tiền, tìm chỗ mất tiền, quyết định và triển khai (cần đăng nhập).",
+        "desc": "Giáo trình tự học chi phí chất lượng (Cost of Quality) cho công ty phân phối thiết bị y tế: bốn ngăn chi phí, đo bằng tiền, tìm chỗ mất tiền, quyết định và triển khai (cần đăng nhập).",
         "parts": [
             ("1-nen-tang", "Chi phí chất lượng là gì, bốn ngăn chi phí, các mô hình, mức chất lượng nên chọn, chi phí ẩn."),
             ("2-do-bang-tien", "Lập sổ chi phí chất lượng, đo từng ngăn, rủi ro và chi phí kỳ vọng, chỉ số và chuẩn hóa."),
-            ("3-cho-tien-mat", "Trước, trong và sau xét nghiệm; máy, hóa chất, nhà cung cấp; con người."),
-            ("4-ky-thuat-moi", "Chi phí chất lượng của một mẫu NGS, thẩm định, đưa chất lượng vào giá bán."),
+            ("3-cho-tien-mat", "Đặt hàng và nhập khẩu, nội kiểm, kho lạnh và giao hàng, máy tại khách hàng, con người."),
+            ("4-ky-thuat-moi", "Đưa NGS vào phòng của khách, nghiệm thu và thẩm định, đưa chất lượng vào giá bán và hồ sơ thầu."),
             ("5-quyet-dinh-trien-khai", "Hồ sơ đầu tư, chọn việc và kiểm chứng, báo cáo cho lãnh đạo, chương trình 12 tháng, bốn ca thật."),
             ("6-thuc-hanh-tra-cuu", "Dự án cuối khóa, khung pháp lý, từ điển thuật ngữ, ngân hàng câu hỏi và tài liệu."),
         ],
     },
     "kiem-soat-noi-bo": {
-        "desc": "Giáo trình tự học kiểm soát nội bộ và quản trị rủi ro cho dịch vụ xét nghiệm: COSO, ba tuyến, đo rủi ro bằng tiền, kiểm soát từng chu trình (cần đăng nhập).",
+        "desc": "Giáo trình tự học kiểm soát nội bộ và quản trị rủi ro cho công ty nhập khẩu, phân phối thiết bị y tế: COSO, ba tuyến, đo rủi ro bằng tiền, kiểm soát từng chu trình (cần đăng nhập).",
         "parts": [
             ("1-nen-tang", "Kiểm soát nội bộ, khung COSO, khẩu vị rủi ro, ba tuyến, vì sao kiểm soát thất bại."),
             ("2-tim-va-do-rui-ro", "Sổ rủi ro, ma trận rủi ro, đo rủi ro bằng tiền, xử lý rủi ro và chỉ số cảnh báo."),
             ("3-thiet-ke-kiem-tra", "Các loại chốt kiểm soát, tách vai và phân quyền, lưu đồ, kiểm tra kiểm soát."),
-            ("4-tung-chu-trinh", "Mua hàng, kho hóa chất, doanh thu, máy đặt và bên thứ ba, LIS, dữ liệu, liên tục hoạt động."),
-            ("5-ky-thuat-moi-giam-sat", "Kiểm soát khi triển khai NGS, xung đột lợi ích, kiểm toán nội bộ, báo cáo rủi ro, bốn ca thật."),
+            ("4-tung-chu-trinh", "Mua hàng nhập khẩu, kho và chuỗi lạnh, doanh thu, máy đặt và đại lý, phần mềm, dữ liệu, liên tục hoạt động."),
+            ("5-ky-thuat-moi-giam-sat", "Đưa NGS vào phân phối, xung đột lợi ích và đấu thầu, kiểm toán nội bộ, báo cáo rủi ro, bốn ca thật."),
             ("6-thuc-hanh-tra-cuu", "Dự án cuối khóa, khung pháp lý, từ điển thuật ngữ, ngân hàng câu hỏi và tài liệu."),
         ],
     },
@@ -71,15 +71,18 @@ TIM_CU = "Mục lục bên trái luôn hiện. Ô tìm kiếm (phím <code>/</co
 TEXT_FIX = [
     ("ke-toan-quan-tri", "index", "Mục lục bên trái luôn hiện, kèm các mục của chương đang đọc. Ô tìm kiếm ở đầu mục lục (phím <code>/</code> hoặc <code>Ctrl</code>+<code>K</code>)", TIM),
     ("ke-toan-quan-tri", "index", "nằm cùng thư mục.", "(bấm vào tên file để tải)."),
-    ("cost-of-quality", "index", "<p>Liên kết trên mở được khi hai thư mục khóa học nằm cạnh nhau trong cùng thư mục cha, đúng như trên OneDrive.</p>", ""),
+    ("cost-of-quality", "index", " Liên kết mở được khi hai thư mục khóa học nằm cạnh nhau trong cùng thư mục cha, đúng như trên OneDrive.", ""),
     ("cost-of-quality", "index", TIM_CU, TIM),
     ("cost-of-quality", "index", "nằm cùng thư mục:", "(bấm vào tên file để tải):"),
-    ("cost-of-quality", "ch26", "cùng thư mục với giáo trình:", "bấm vào tên file để tải:"),
-    ("kiem-soat-noi-bo", "index", " Liên kết mở được khi các thư mục khóa học nằm cạnh nhau, đúng như trên OneDrive.", ""),
+    ("cost-of-quality", "ch26", "nằm cùng folder.", "(bấm vào tên file để tải)."),
     ("kiem-soat-noi-bo", "index", TIM_CU, TIM),
     ("kiem-soat-noi-bo", "index", "nằm cùng thư mục:", "(bấm vào tên file để tải):"),
     ("kiem-soat-noi-bo", "ch26", "cùng thư mục với giáo trình:", "bấm vào tên file để tải:"),
 ]
+# Mô tả chương hiện công khai: không gắn tên một doanh nghiệp đang bị điều tra, chưa có phán quyết. (khóa, chương): (câu gốc, câu mới)
+MO_TA_CONG_KHAI = {
+    ("kiem-soat-noi-bo", "25"): ("Henry Schein và vụ Việt Mỹ:", "Henry Schein và một vụ đang điều tra ở Việt Nam:"),
+}
 
 
 def yq(s):
@@ -283,7 +286,12 @@ def main():
         for c in cs:
             page = "ch" + c["n"]
             title = f'{c["n"]} · {body(page)}'
-            write(f"{slug}/chuong-{c['n']}.md", stub(goi, page, title, c["d"], c["n"]))
+            desc = c["d"]
+            if (goi, c["n"]) in MO_TA_CONG_KHAI:
+                a, z = MO_TA_CONG_KHAI[goi, c["n"]]
+                assert a in desc, ("MO_TA_CONG_KHAI không khớp", desc)
+                desc = desc.replace(a, z)
+            write(f"{slug}/chuong-{c['n']}.md", stub(goi, page, title, desc, c["n"]))
             muc.append(f"- [{title}]({url(goi, page)})")
         write(f"{slug}/index.md", "\n".join(["---", f"title: {yq(pt)}", f"description: {yq(pdesc)}", f"tags: [{goi}, giao-trinh-{goi}]", "---", "", pdesc, "", *muc, "",
                                              "Nội dung từng chương cần đăng nhập email.", "", f"[← Về trang giáo trình]({b}/)", ""]))

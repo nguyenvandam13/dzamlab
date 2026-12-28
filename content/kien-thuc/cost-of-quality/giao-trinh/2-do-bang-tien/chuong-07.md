@@ -1,9 +1,9 @@
 ---
 title: "07 · Đo chi phí phòng ngừa và đánh giá"
-description: "Tách phần phòng ngừa trong lương và hợp đồng, tính tiền nội kiểm theo nhóm, và đánh giá xem khoản nào đang chi thừa"
+description: "Tách phần phòng ngừa trong lương và hợp đồng, tiền kiểm hàng nhập, theo dõi nhiệt độ, nghiệm thu; khoản nào đang chi thừa, khoản nào đang thiếu"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "07"
 ---
 

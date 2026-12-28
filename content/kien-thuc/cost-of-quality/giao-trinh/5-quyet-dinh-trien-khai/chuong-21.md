@@ -1,9 +1,9 @@
 ---
 title: "21 · Hồ sơ đầu tư cho chất lượng"
-description: "Sáu dự án cải tiến, hai cách tính hoàn vốn, NPV, thử độ nhạy và mẫu đề xuất một trang"
+description: "Sáu dự án của công ty phân phối, hai cách tính hoàn vốn, giá trị hiện tại, thử độ nhạy và mẫu đề xuất một trang"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "21"
 ---
 

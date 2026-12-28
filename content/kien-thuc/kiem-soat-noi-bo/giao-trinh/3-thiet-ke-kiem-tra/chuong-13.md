@@ -3,7 +3,7 @@ title: "13 · Kiểm tra kiểm soát"
 description: "Kiểm tra thiết kế và vận hành, chọn cỡ mẫu có căn cứ, xếp mức khiếm khuyết và theo dõi sửa"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "13"
 ---
 

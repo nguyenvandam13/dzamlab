@@ -1,9 +1,9 @@
 ---
 title: "02 · COSO: năm thành phần, mười bảy nguyên tắc"
-description: "Khung được dùng rộng nhất để thiết kế và đánh giá kiểm soát, dịch sang việc của phòng xét nghiệm"
+description: "Khung được dùng rộng nhất để thiết kế và đánh giá kiểm soát, dịch sang việc của nhà nhập khẩu, phân phối thiết bị y tế"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "02"
 ---
 

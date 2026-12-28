@@ -1,9 +1,9 @@
 ---
-title: "15 · Sau xét nghiệm: duyệt, trả đúng hẹn, báo nguy kịch"
-description: "Duyệt tự động, giá của một phút trễ, kết quả nguy kịch, và những lỗi trong chính tờ báo cáo"
+title: "15 · Kho lạnh, giao hàng và đúng hẹn"
+description: "Chuỗi lạnh từ sân bay đến tủ của khách, giá của một giờ trễ, đơn thiếu, giấy tờ giao nhận, và truy xuất lô"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "15"
 ---
 

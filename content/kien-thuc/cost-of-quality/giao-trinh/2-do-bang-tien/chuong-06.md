@@ -3,7 +3,7 @@ title: "06 · Lập sổ chi phí chất lượng"
 description: "Bảy bước từ số liệu có sẵn đến một trang báo cáo; nguồn số; đơn giá chuẩn; đối chiếu với kế toán"
 tags: [cost-of-quality, giao-trinh-cost-of-quality]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "06"
 ---
 

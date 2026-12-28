@@ -1,9 +1,9 @@
 ---
-title: "10 · Giá thành một mẫu NGS"
-description: "Từ số read đến tiền: độ sâu, số mẫu một mẻ, chứng, chạy lại, tin sinh, diễn giải; đường cong giá thành theo cỡ mẻ"
+title: "10 · Khách hàng tính giá thành một xét nghiệm thế nào"
+description: "Ngồi sang ghế phòng xét nghiệm: từ giá hộp kit đến chi phí một kết quả; hệ số tiêu thụ; công, máy, chi phí chung; đọc báo giá như người mua"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "10"
 ---
 

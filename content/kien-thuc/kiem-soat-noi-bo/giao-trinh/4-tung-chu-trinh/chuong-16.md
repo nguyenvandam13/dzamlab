@@ -1,9 +1,9 @@
 ---
-title: "16 · Doanh thu: từ chỉ định đến tiền"
-description: "Dịch vụ đã làm mà không ghi thu, thu mà không nộp, giảm giá sai quyền, và công nợ"
+title: "16 · Doanh thu: từ đơn hàng đến tiền"
+description: "Giá, hóa đơn, ghi đúng kỳ, công nợ bệnh viện, tuổi nợ và ngưỡng ngừng giao"
 tags: [kiem-soat-noi-bo, giao-trinh-kiem-soat-noi-bo]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "16"
 ---
 

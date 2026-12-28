@@ -1,9 +1,9 @@
 ---
-title: "26 · Dự án cuối khóa"
-description: "Lập hồ sơ đầy đủ cho một dịch vụ mới bằng file Excel đi kèm, từ giá thành đến báo cáo một trang"
+title: "26 · Dự án cuối khóa: có nên mở dòng tế bào dòng chảy"
+description: "Một bộ số liệu, tám việc, một trang trình bày; lời giải mẫu để đối chiếu sau khi làm xong"
 tags: [ke-toan-quan-tri, giao-trinh-ke-toan-quan-tri]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-27
+cap-nhat: 2026-12-28
 chuong: "26"
 ---
 

@@ -11,6 +11,7 @@ Mỗi tuần, một số tin trong [[diem-tin/ban-tin-tuan/index|Bản tin tuầ
 
 | Bài phân tích | Mã sự kiện |
 | --- | --- |
+| [[diem-tin/phan-tich/sk-2026-0344\|MELD–NLR và RNA vòng trong ung thư gan: đọc sâu số liệu, so sánh vị trí các vùng gen đích]] | SK-2026-0344 |
 | [[diem-tin/phan-tich/sk-2026-0356\|Trung Quốc trả tiền xét nghiệm theo chỉ số, không theo máy: bài học giá cho Việt Nam]] | SK-2026-0356 |
 
 ## Tuần 21–27/12/2026

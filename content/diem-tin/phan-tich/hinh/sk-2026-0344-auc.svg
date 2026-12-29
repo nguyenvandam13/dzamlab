@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" role="img" font-family="Segoe UI, Roboto, Arial, sans-serif"><title>AUC phân biệt BCLC C trong 62 người ung thư gan</title><desc>MELD-NLR 0,90; NLR 0,80; MELD 0,77; CRP 0,74; PLR 0,71; hsa_circ_101555 0,69</desc><rect width="900" height="370" fill="#fff"/>
+<text x="20.0" y="30.0" font-size="20" text-anchor="start" fill="#191919" font-weight="700" >RNA vòng xếp sau cả các xét nghiệm thường quy</text>
+<text x="20.0" y="54.0" font-size="15" text-anchor="start" fill="#666666" font-weight="400" >AUC khi nhận ra giai đoạn BCLC C trong 62 người đã có ung thư gan (28 ca BCLC C)</text>
+<line x1="200.0" y1="75.0" x2="200.0" y2="318.0" stroke="#e5e5e5" stroke-width="1" />
+<text x="200.0" y="338.0" font-size="14" text-anchor="middle" fill="#666666" font-weight="400" >0,5</text>
+<line x1="320.0" y1="75.0" x2="320.0" y2="318.0" stroke="#e5e5e5" stroke-width="1" />
+<text x="320.0" y="338.0" font-size="14" text-anchor="middle" fill="#666666" font-weight="400" >0,6</text>
+<line x1="440.0" y1="75.0" x2="440.0" y2="318.0" stroke="#e5e5e5" stroke-width="1" />
+<text x="440.0" y="338.0" font-size="14" text-anchor="middle" fill="#666666" font-weight="400" >0,7</text>
+<line x1="560.0" y1="75.0" x2="560.0" y2="318.0" stroke="#e5e5e5" stroke-width="1" />
+<text x="560.0" y="338.0" font-size="14" text-anchor="middle" fill="#666666" font-weight="400" >0,8</text>
+<line x1="680.0" y1="75.0" x2="680.0" y2="318.0" stroke="#e5e5e5" stroke-width="1" />
+<text x="680.0" y="338.0" font-size="14" text-anchor="middle" fill="#666666" font-weight="400" >0,9</text>
+<line x1="800.0" y1="75.0" x2="800.0" y2="318.0" stroke="#e5e5e5" stroke-width="1" />
+<text x="800.0" y="338.0" font-size="14" text-anchor="middle" fill="#666666" font-weight="400" >1,0</text>
+<text x="188.0" y="97.0" font-size="15" text-anchor="end" fill="#191919" font-weight="400" >MELD + NLR</text>
+<line x1="200.0" y1="92.0" x2="680.0" y2="92.0" stroke="#257de0" stroke-width="3" />
+<circle cx="680.0" cy="92.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="696.0" y="97.0" font-size="15" text-anchor="start" fill="#191919" font-weight="600" >0,90 (0,82–0,97)</text>
+<text x="188.0" y="135.0" font-size="15" text-anchor="end" fill="#191919" font-weight="400" >NLR</text>
+<line x1="200.0" y1="130.0" x2="560.0" y2="130.0" stroke="#257de0" stroke-width="3" />
+<circle cx="560.0" cy="130.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="576.0" y="135.0" font-size="15" text-anchor="start" fill="#191919" font-weight="600" >0,80</text>
+<text x="188.0" y="173.0" font-size="15" text-anchor="end" fill="#191919" font-weight="400" >MELD</text>
+<line x1="200.0" y1="168.0" x2="524.0" y2="168.0" stroke="#257de0" stroke-width="3" />
+<circle cx="524.0" cy="168.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="540.0" y="173.0" font-size="15" text-anchor="start" fill="#191919" font-weight="600" >0,77</text>
+<text x="188.0" y="211.0" font-size="15" text-anchor="end" fill="#191919" font-weight="400" >CRP</text>
+<line x1="200.0" y1="206.0" x2="488.0" y2="206.0" stroke="#257de0" stroke-width="3" />
+<circle cx="488.0" cy="206.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="504.0" y="211.0" font-size="15" text-anchor="start" fill="#191919" font-weight="600" >0,74</text>
+<text x="188.0" y="249.0" font-size="15" text-anchor="end" fill="#191919" font-weight="400" >PLR</text>
+<line x1="200.0" y1="244.0" x2="452.0" y2="244.0" stroke="#257de0" stroke-width="3" />
+<circle cx="452.0" cy="244.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="468.0" y="249.0" font-size="15" text-anchor="start" fill="#191919" font-weight="600" >0,71</text>
+<text x="188.0" y="287.0" font-size="15" text-anchor="end" fill="#191919" font-weight="400" >hsa_circ_101555</text>
+<line x1="200.0" y1="282.0" x2="428.0" y2="282.0" stroke="#00b894" stroke-width="3" />
+<circle cx="428.0" cy="282.0" r="8" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<text x="444.0" y="287.0" font-size="15" text-anchor="start" fill="#191919" font-weight="600" >0,69</text>
+<text x="20.0" y="360.0" font-size="13" text-anchor="start" fill="#666666" font-weight="400" >Trục bắt đầu từ 0,5 (tương đương đoán ngẫu nhiên). Xanh dương: xét nghiệm thường quy; xanh ngọc: RNA vòng. Trong ngoặc: KTC 95%.</text>
+</svg>

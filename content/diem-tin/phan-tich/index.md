@@ -7,6 +7,12 @@ Mỗi tuần, một số tin trong [[diem-tin/ban-tin-tuan/index|Bản tin tuầ
 
 > [!info] Phân tích do AI soạn từ nguồn công khai, có người duyệt. Vui lòng kiểm tra nguồn gốc trước khi sử dụng.
 
+## Tuần 28/12/2026–03/01/2027
+
+| Bài phân tích | Mã sự kiện |
+| --- | --- |
+| [[diem-tin/phan-tich/sk-2026-0356\|Trung Quốc trả tiền xét nghiệm theo chỉ số, không theo máy: bài học giá cho Việt Nam]] | SK-2026-0356 |
+
 ## Tuần 21–27/12/2026
 
 | Bài phân tích | Mã sự kiện |

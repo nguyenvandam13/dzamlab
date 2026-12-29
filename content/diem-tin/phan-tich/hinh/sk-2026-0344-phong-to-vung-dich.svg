@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 800" width="900" height="800" role="img" font-family="Segoe UI, Roboto, Arial, sans-serif"><title>Phóng to bốn vùng đích</title><desc>TERT promoter, CTNNB1 exon 3, TP53 exon 7 và vùng CSNK1G1 tạo RNA vòng, theo GRCh38</desc><rect width="900" height="800" fill="#fff"/>
+<text x="20.0" y="30.0" font-size="20" text-anchor="start" fill="#191919" font-weight="700" >Phóng to bốn vùng đích (GRCh38)</text>
+<text x="20.0" y="72.0" font-size="16" text-anchor="start" fill="#191919" font-weight="600" >A. Promoter TERT, chr5: hai điểm nóng cách nhau 22 bp</text>
+<line x1="60.0" y1="144.0" x2="840.0" y2="144.0" stroke="#a6a6a6" stroke-width="2" />
+<text x="60.0" y="188.0" font-size="13" text-anchor="start" fill="#666666" font-weight="400" >1.294.950</text>
+<text x="840.0" y="188.0" font-size="13" text-anchor="end" fill="#666666" font-weight="400" >1.295.400</text>
+<text x="450.0" y="188.0" font-size="13" text-anchor="middle" fill="#666666" font-weight="400" >chiều gen: phải → trái · khung 451 bp</text>
+<rect x="60.0" y="135.0" width="204.5" height="18" fill="#d9d9d9" rx="0" />
+<text x="68.7" y="149.0" font-size="13" text-anchor="start" fill="#191919" font-weight="400" >exon 1</text>
+<line x1="127.6" y1="130.0" x2="127.6" y2="156.0" stroke="#191919" stroke-width="1.5" />
+<text x="127.6" y="124.0" font-size="13" text-anchor="middle" fill="#191919" font-weight="400" >ATG</text>
+<circle cx="342.5" cy="144.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="347.5" y="128.0" font-size="14" text-anchor="end" fill="#191919" font-weight="400" >C228T (−124) 1.295.113</text>
+<circle cx="380.7" cy="144.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="375.7" y="128.0" font-size="14" text-anchor="start" fill="#191919" font-weight="400" >C250T (−146) 1.295.135</text>
+<line x1="167.5" y1="166.0" x2="633.7" y2="166.0" stroke="#191919" stroke-width="2" />
+<line x1="167.5" y1="161.0" x2="167.5" y2="171.0" stroke="#191919" stroke-width="2" />
+<line x1="633.7" y1="161.0" x2="633.7" y2="171.0" stroke="#191919" stroke-width="2" />
+<text x="639.7" y="171.0" font-size="13" text-anchor="start" fill="#191919" font-weight="400" >đoạn PCR 270 bp</text>
+<text x="20.0" y="258.0" font-size="16" text-anchor="start" fill="#191919" font-weight="600" >B. CTNNB1 exon 3, chr3: cụm codon 32–45</text>
+<line x1="60.0" y1="330.0" x2="840.0" y2="330.0" stroke="#a6a6a6" stroke-width="2" />
+<text x="60.0" y="374.0" font-size="13" text-anchor="start" fill="#666666" font-weight="400" >41.224.350</text>
+<text x="840.0" y="374.0" font-size="13" text-anchor="end" fill="#666666" font-weight="400" >41.224.900</text>
+<text x="450.0" y="374.0" font-size="13" text-anchor="middle" fill="#666666" font-weight="400" >chiều gen: trái → phải · khung 551 bp</text>
+<rect x="309.6" y="321.0" width="321.9" height="18" fill="#d9d9d9" rx="0" />
+<text x="506.7" y="335.0" font-size="13" text-anchor="start" fill="#191919" font-weight="400" >exon 3</text>
+<rect x="423.1" y="321.0" width="58.1" height="18" fill="#257de0" rx="0" />
+<text x="451.4" y="314.0" font-size="14" text-anchor="middle" fill="#191919" font-weight="400" >codon 32–45: 41.224.606–41.224.647</text>
+<line x1="99.7" y1="352.0" x2="703.9" y2="352.0" stroke="#191919" stroke-width="2" />
+<line x1="99.7" y1="347.0" x2="99.7" y2="357.0" stroke="#191919" stroke-width="2" />
+<line x1="703.9" y1="347.0" x2="703.9" y2="357.0" stroke="#191919" stroke-width="2" />
+<text x="93.7" y="357.0" font-size="13" text-anchor="end" fill="#191919" font-weight="400" >427 bp</text>
+<text x="20.0" y="444.0" font-size="16" text-anchor="start" fill="#191919" font-weight="600" >C. TP53 exon 7, chr17: một điểm duy nhất</text>
+<line x1="60.0" y1="516.0" x2="840.0" y2="516.0" stroke="#a6a6a6" stroke-width="2" />
+<text x="60.0" y="560.0" font-size="13" text-anchor="start" fill="#666666" font-weight="400" >7.674.130</text>
+<text x="840.0" y="560.0" font-size="13" text-anchor="end" fill="#666666" font-weight="400" >7.674.340</text>
+<text x="450.0" y="560.0" font-size="13" text-anchor="middle" fill="#666666" font-weight="400" >chiều gen: phải → trái · khung 211 bp</text>
+<rect x="249.4" y="507.0" width="404.9" height="18" fill="#d9d9d9" rx="0" />
+<text x="561.4" y="521.0" font-size="13" text-anchor="start" fill="#191919" font-weight="400" >exon 7</text>
+<circle cx="379.4" cy="516.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="379.4" y="500.0" font-size="14" text-anchor="middle" fill="#191919" font-weight="400" >R249S (c.747G&gt;T) 7.674.216</text>
+<text x="20.0" y="630.0" font-size="16" text-anchor="start" fill="#191919" font-weight="600" >D. CSNK1G1, chr15: sáu exon nối vòng thành hsa_circ_101555</text>
+<line x1="60.0" y1="702.0" x2="840.0" y2="702.0" stroke="#a6a6a6" stroke-width="2" />
+<text x="60.0" y="746.0" font-size="13" text-anchor="start" fill="#666666" font-weight="400" >64.202.500</text>
+<text x="840.0" y="746.0" font-size="13" text-anchor="end" fill="#666666" font-weight="400" >64.217.300</text>
+<text x="450.0" y="746.0" font-size="13" text-anchor="middle" fill="#666666" font-weight="400" >chiều gen: phải → trái · khung 14.801 bp</text>
+<rect x="90.7" y="692.0" width="5.6" height="20" fill="#00b894" rx="0" />
+<text x="93.5" y="729.0" font-size="13" text-anchor="middle" fill="#191919" font-weight="400" >E10</text>
+<rect x="162.3" y="692.0" width="7.8" height="20" fill="#00b894" rx="0" />
+<text x="161.2" y="729.0" font-size="13" text-anchor="middle" fill="#191919" font-weight="400" >E9</text>
+<rect x="184.6" y="692.0" width="4.4" height="20" fill="#00b894" rx="0" />
+<text x="195.9" y="729.0" font-size="13" text-anchor="middle" fill="#191919" font-weight="400" >E8</text>
+<rect x="324.0" y="692.0" width="4.5" height="20" fill="#00b894" rx="0" />
+<text x="326.2" y="729.0" font-size="13" text-anchor="middle" fill="#191919" font-weight="400" >E7</text>
+<rect x="660.3" y="692.0" width="12.3" height="20" fill="#00b894" rx="0" />
+<text x="666.4" y="729.0" font-size="13" text-anchor="middle" fill="#191919" font-weight="400" >E6</text>
+<rect x="801.1" y="692.0" width="8.0" height="20" fill="#00b894" rx="0" />
+<text x="805.1" y="729.0" font-size="13" text-anchor="middle" fill="#191919" font-weight="400" >E5</text>
+<path d="M 91 690 C 151 644, 749 644, 809 690" stroke="#f47230" stroke-width="2" fill="none"/>
+<text x="450.0" y="678.0" font-size="14" text-anchor="middle" fill="#191919" font-weight="400" >điểm nối ngược: cuối E10 nối với đầu E5</text>
+<text x="20.0" y="792.0" font-size="13" text-anchor="start" fill="#666666" font-weight="400" >Đánh số exon theo NM_022048.5. Đoạn PCR ở A và B: tính từ mồi của nghiên cứu Brazil (2025).</text>
+</svg>

@@ -20,8 +20,9 @@ Cây mục lục bên trái giữ đúng thứ tự đọc của từng gói. Ô
 | [Kế toán quản trị](/kien-thuc/ke-toan-quan-tri/) | Giáo trình giá vốn, định giá và dự thầu cho công ty nhập khẩu, thương mại thiết bị xét nghiệm (29 chương, cần đăng nhập) | 🌳 giáo trình hoàn thiện |
 | [Cost of Quality](/kien-thuc/cost-of-quality/) | Giáo trình chi phí chất lượng cho công ty phân phối thiết bị y tế (29 chương, cần đăng nhập) | 🌳 giáo trình hoàn thiện |
 | [Kiểm soát nội bộ và quản trị rủi ro](/kien-thuc/kiem-soat-noi-bo/) | Giáo trình kiểm soát nội bộ và quản trị rủi ro cho công ty nhập khẩu, phân phối thiết bị y tế (29 chương, cần đăng nhập) | 🌳 giáo trình hoàn thiện |
+| [Quản trị công ty dịch vụ](/kien-thuc/cong-ty-dich-vu/) | Giáo trình quản trị công ty dịch vụ chuyên nghiệp cho khối dịch vụ của công ty nhập khẩu, phân phối thiết bị xét nghiệm (29 chương, cần đăng nhập) | 🌳 giáo trình hoàn thiện |
 
-Ba gói Kế toán quản trị, Cost of Quality, Kiểm soát nội bộ và quản trị rủi ro viết cho công ty nhập khẩu, phân phối thiết bị y tế, dùng chung một công ty mẫu giả định; nên đọc theo thứ tự đó.
+Bốn gói Kế toán quản trị, Cost of Quality, Kiểm soát nội bộ và quản trị rủi ro, Quản trị công ty dịch vụ viết cho công ty nhập khẩu, phân phối thiết bị y tế, dùng chung một công ty mẫu giả định; nên đọc theo thứ tự đó.
 
 Các nhóm ứng dụng khác như giải phẫu bệnh, hóa sinh, miễn dịch sẽ được bổ sung thành các gói riêng theo cùng cấu trúc.
 

@@ -38,6 +38,11 @@ export const GOI: Goi[] = [
     ten: "Kiểm soát nội bộ",
     moTa: "Ba tuyến phòng vệ và quản trị rủi ro cho nhà phân phối.",
   },
+  {
+    slug: "cong-ty-dich-vu",
+    ten: "Quản trị công ty dịch vụ",
+    moTa: "Cách Deloitte, BCG vận hành, áp dụng cho khối dịch vụ thiết bị xét nghiệm.",
+  },
 ]
 
 /** Các trang mục có ảnh đầu trang: slug → tên tệp hình trong quartz/static/hinh/. */

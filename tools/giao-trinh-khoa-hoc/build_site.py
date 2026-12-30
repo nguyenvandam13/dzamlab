@@ -8,7 +8,7 @@ chỉ người có email trong bảng nguoi_duyet đọc được (RLS).
 Cách dùng (khóa không bao giờ ghi vào repo):
   pip install cryptography beautifulsoup4 lxml
   GT_KEY_FILE=<file khóa> python3 tools/giao-trinh-khoa-hoc/build_site.py <khóa học> <thư mục GiaoTrinh-...> .
-<khóa học> là một trong: ke-toan-quan-tri, cost-of-quality, kiem-soat-noi-bo.
+<khóa học> là một trong: ke-toan-quan-tri, cost-of-quality, kiem-soat-noi-bo, cong-ty-dich-vu.
 Chạy lại khi bản gốc thay đổi: thư mục giao-trinh/ của khóa được ghi đè. Không sửa tay các file sinh ra.
 """
 import base64, datetime, glob, json, os, re, shutil, sys
@@ -55,15 +55,28 @@ KHOA = {
             ("6-thuc-hanh-tra-cuu", "Dự án cuối khóa, khung pháp lý, từ điển thuật ngữ, ngân hàng câu hỏi và tài liệu."),
         ],
     },
+    "cong-ty-dich-vu": {
+        "desc": "Giáo trình tự học quản trị công ty dịch vụ chuyên nghiệp cho khối dịch vụ của công ty nhập khẩu, phân phối thiết bị xét nghiệm: kinh tế học dịch vụ, tổ chức, tư vấn, vận hành, tài sản tri thức và AI (cần đăng nhập).",
+        "parts": [
+            ("1-kinh-te-hoc", "Ba loại việc, đòn bẩy chuyên môn, công thức lợi nhuận, định giá dịch vụ, mô hình Deloitte và BCG."),
+            ("2-to-chuc", "Thiết kế tổ chức, ma trận, quyền quyết định, điều phối nguồn lực, con đường nghề nghiệp, lương thưởng."),
+            ("3-phuong-phap-tu-van", "Đặt đúng vấn đề, hiểu khách cần gì, thiết kế dịch vụ, viết đề xuất và phạm vi, xung đột lợi ích."),
+            ("4-van-hanh-tai-chinh", "Cam kết dịch vụ và công suất, dự án giá cố định, lợi nhuận theo khách hàng, phí nội bộ, bảng chỉ số."),
+            ("5-tri-thuc-ai", "Biến kinh nghiệm thành tài sản, đào tạo và chứng nhận, dùng AI trong dịch vụ."),
+            ("6-chien-luoc", "Chiến lược dịch vụ, dự án cuối khóa, tra cứu và ngân hàng câu hỏi."),
+        ],
+    },
 }
 # Số chương cuối của từng phần, dùng để đổi link sang chương của khóa khác mà không cần bản gốc khóa đó.
 CUOI = {
     "ke-toan-quan-tri": (4, 11, 17, 20, 25, 29),
     "cost-of-quality": (5, 12, 17, 20, 25, 29),
     "kiem-soat-noi-bo": (5, 9, 13, 20, 25, 29),
+    "cong-ty-dich-vu": (6, 12, 17, 22, 25, 29),
 }
 # Thư mục trên OneDrive -> khóa học
-FOLDER = {"GiaoTrinh-KeToanQuanTri": "ke-toan-quan-tri", "GiaoTrinh-CostOfQuality": "cost-of-quality", "GiaoTrinh-KiemSoatNoiBo": "kiem-soat-noi-bo"}
+FOLDER = {"GiaoTrinh-KeToanQuanTri": "ke-toan-quan-tri", "GiaoTrinh-CostOfQuality": "cost-of-quality", "GiaoTrinh-KiemSoatNoiBo": "kiem-soat-noi-bo",
+          "GiaoTrinh-CongTyDichVu": "cong-ty-dich-vu"}
 
 # Câu nói về bản để trên máy, đổi cho đúng khi đọc trên site: (khóa, trang, câu gốc, câu mới)
 TIM = "Mục lục các chương ở cây bên trái trang (trên điện thoại: nút menu). Ô tìm ở đầu mỗi chương (phím <code>/</code>)"
@@ -78,6 +91,8 @@ TEXT_FIX = [
     ("kiem-soat-noi-bo", "index", TIM_CU, TIM),
     ("kiem-soat-noi-bo", "index", "nằm cùng thư mục:", "(bấm vào tên file để tải):"),
     ("kiem-soat-noi-bo", "ch26", "cùng thư mục với giáo trình:", "bấm vào tên file để tải:"),
+    ("cong-ty-dich-vu", "index", TIM_CU, TIM),
+    ("cong-ty-dich-vu", "index", "nằm cùng thư mục:", "(bấm vào tên file để tải):"),
 ]
 # Mô tả chương hiện công khai: không gắn tên một doanh nghiệp đang bị điều tra, chưa có phán quyết. (khóa, chương): (câu gốc, câu mới)
 MO_TA_CONG_KHAI = {

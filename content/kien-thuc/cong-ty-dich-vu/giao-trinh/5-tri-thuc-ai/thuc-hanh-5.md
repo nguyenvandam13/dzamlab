@@ -1,6 +1,6 @@
 ---
 title: "Thực hành 5 · Bàn giao, viết lại thành tài sản, và dùng AI có kiểm soát"
-description: "Dự án Bình An, buổi 5: làm sao để khoa tự chạy khi ta rút, và để dự án sau tốn ít hơn một phần ba giờ"
+description: "Dự án Mây Trắng, buổi 5: làm sao để khoa tự chạy khi ta rút, và để dự án sau tốn ít hơn một phần ba giờ"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
 cap-nhat: 2026-12-31

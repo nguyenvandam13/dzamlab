@@ -1,6 +1,6 @@
 ---
-title: "Thực hành 4 · Chạy, đo và xử lý phát sinh ở Bình An"
-description: "Dự án Bình An, buổi 4: tuần thứ năm tốn quá tay, khách nhờ thêm việc, và phép thử hai khu cho ra số"
+title: "Thực hành 4 · Chạy, đo và xử lý phát sinh ở Mây Trắng"
+description: "Dự án Mây Trắng, buổi 4: tuần thứ năm tốn quá tay, khách nhờ thêm việc, và phép thử hai khu cho ra số"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
 cap-nhat: 2026-12-31

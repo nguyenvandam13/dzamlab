@@ -1,6 +1,6 @@
 ---
 title: "Thực hành 6 · Từ một dự án tới một dòng dịch vụ: trình hội đồng"
-description: "Dự án Bình An, buổi 6: hai quyết định vốn riêng, một trang xin tiền, ba câu hỏi khó, và bài tốt nghiệp của bạn"
+description: "Dự án Mây Trắng, buổi 6: hai quyết định vốn riêng, một trang xin tiền, ba câu hỏi khó, và bài tốt nghiệp của bạn"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
 cap-nhat: 2026-12-31

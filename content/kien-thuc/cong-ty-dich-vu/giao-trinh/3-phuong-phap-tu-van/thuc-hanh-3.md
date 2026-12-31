@@ -1,6 +1,6 @@
 ---
-title: "Thực hành 3 · Tìm nguyên nhân và viết đề xuất cho Bình An"
-description: "Dự án Bình An, buổi 3: từ 400 dòng số liệu tới một trang kết luận, một đề xuất ba lựa chọn"
+title: "Thực hành 3 · Tìm nguyên nhân và viết đề xuất cho Mây Trắng"
+description: "Dự án Mây Trắng, buổi 3: từ 400 dòng số liệu tới một trang kết luận, một đề xuất ba lựa chọn"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
 cap-nhat: 2026-12-31

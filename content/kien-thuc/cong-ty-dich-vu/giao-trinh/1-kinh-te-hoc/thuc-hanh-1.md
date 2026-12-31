@@ -1,6 +1,6 @@
 ---
 title: "Thực hành 1 · Từ cuộc gọi tới con số: có nên nhận việc này không?"
-description: "Dự án Bình An, buổi 1: nghe khách, xếp loại việc, ước lượng giờ, giá sàn, giá trị"
+description: "Dự án Mây Trắng, buổi 1: nghe khách, xếp loại việc, ước lượng giờ, giá sàn, giá trị"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
 cap-nhat: 2026-12-31

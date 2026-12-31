@@ -11,7 +11,7 @@ tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 - [15 · Thiết kế dịch vụ và danh mục](/kien-thuc/cong-ty-dich-vu/giao-trinh/3-phuong-phap-tu-van/chuong-15)
 - [16 · Đề xuất, phạm vi và hợp đồng dịch vụ](/kien-thuc/cong-ty-dich-vu/giao-trinh/3-phuong-phap-tu-van/chuong-16)
 - [17 · Cố vấn đáng tin và xung đột lợi ích](/kien-thuc/cong-ty-dich-vu/giao-trinh/3-phuong-phap-tu-van/chuong-17)
-- [Thực hành 3 · Tìm nguyên nhân và viết đề xuất cho Bình An](/kien-thuc/cong-ty-dich-vu/giao-trinh/3-phuong-phap-tu-van/thuc-hanh-3)
+- [Thực hành 3 · Tìm nguyên nhân và viết đề xuất cho Mây Trắng](/kien-thuc/cong-ty-dich-vu/giao-trinh/3-phuong-phap-tu-van/thuc-hanh-3)
 
 Nội dung từng chương cần đăng nhập email.
 

@@ -1,6 +1,6 @@
 ---
-title: "Thực hành 2 · Xếp người, xếp quyền cho dự án Bình An"
-description: "Dự án Bình An, buổi 2: ai làm, ai quyết, lấy giờ ở đâu, và ai học được gì"
+title: "Thực hành 2 · Xếp người, xếp quyền cho dự án Mây Trắng"
+description: "Dự án Mây Trắng, buổi 2: ai làm, ai quyết, lấy giờ ở đâu, và ai học được gì"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
 cap-nhat: 2026-12-31

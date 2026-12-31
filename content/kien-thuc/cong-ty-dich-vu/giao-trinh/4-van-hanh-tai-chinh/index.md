@@ -11,7 +11,7 @@ Cam kết dịch vụ và công suất, dự án giá cố định, lợi nhuậ
 - [20 · Chi phí phục vụ và lợi nhuận theo khách hàng](/kien-thuc/cong-ty-dich-vu/giao-trinh/4-van-hanh-tai-chinh/chuong-20)
 - [21 · Phí dịch vụ nội bộ giữa các công ty trong nhóm](/kien-thuc/cong-ty-dich-vu/giao-trinh/4-van-hanh-tai-chinh/chuong-21)
 - [22 · Bảng chỉ số và chất lượng dịch vụ](/kien-thuc/cong-ty-dich-vu/giao-trinh/4-van-hanh-tai-chinh/chuong-22)
-- [Thực hành 4 · Chạy, đo và xử lý phát sinh ở Bình An](/kien-thuc/cong-ty-dich-vu/giao-trinh/4-van-hanh-tai-chinh/thuc-hanh-4)
+- [Thực hành 4 · Chạy, đo và xử lý phát sinh ở Mây Trắng](/kien-thuc/cong-ty-dich-vu/giao-trinh/4-van-hanh-tai-chinh/thuc-hanh-4)
 
 Nội dung từng chương cần đăng nhập email.
 

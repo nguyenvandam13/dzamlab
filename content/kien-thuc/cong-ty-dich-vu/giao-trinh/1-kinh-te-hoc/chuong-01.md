@@ -3,7 +3,7 @@ title: "01 · Công ty dịch vụ chuyên nghiệp khác gì công ty thương 
 description: "Bốn đặc điểm, hai thị trường, và vì sao cách quản lý kho không dùng được cho người"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "01"
 ---
 

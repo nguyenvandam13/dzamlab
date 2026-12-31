@@ -3,7 +3,7 @@ title: "28 · Tra cứu: khung chuẩn, sách, khóa học và từ điển"
 description: "Đọc gì tiếp, học ở đâu, luật nào phải hỏi, điều gì giáo trình chưa kiểm được"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "28"
 ---
 

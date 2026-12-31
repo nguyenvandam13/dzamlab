@@ -3,7 +3,7 @@ title: "12 · Lương thưởng và chia thành quả"
 description: "Thưởng theo giờ, theo doanh số, theo nhóm hay theo tài sản để lại; và cách thử trước khi đổi"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "12"
 ---
 

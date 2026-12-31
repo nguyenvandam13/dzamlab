@@ -3,7 +3,7 @@ title: "27 · Dự án cuối khóa: đề án khối dịch vụ 2027–2030"
 description: "Ghép mọi chương thành một đề án có lộ trình, số tiền, mốc dừng, và một trang cho hội đồng"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "27"
 ---
 

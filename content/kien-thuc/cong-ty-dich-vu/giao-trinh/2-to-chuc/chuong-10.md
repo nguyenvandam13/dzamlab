@@ -3,7 +3,7 @@ title: "10 · PMO và điều phối nguồn lực"
 description: "Một lịch chung, họp hai mươi phút mỗi tuần, và cách nhận việc mà không vỡ"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "10"
 ---
 

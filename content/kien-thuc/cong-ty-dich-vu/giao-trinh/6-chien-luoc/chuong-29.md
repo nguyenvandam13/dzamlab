@@ -3,7 +3,7 @@ title: "29 · Kế hoạch ôn và ngân hàng câu hỏi"
 description: "Lịch 26 tuần, bộ sản phẩm phải có, cách tự chấm, và toàn bộ trắc nghiệm"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "29"
 ---
 

@@ -3,7 +3,7 @@ title: "05 · Định giá dịch vụ"
 description: "Theo giờ, trọn gói, thuê bao, theo kết quả; và cách đưa giá cho khách mua hóa chất"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "05"
 ---
 

@@ -102,7 +102,7 @@ export interface DuLieu {
   phapLy: Bai[]
   banTinTuan: Bai[]
   /** Theo slug của gói. */
-  goi: Record<string, { phan: Bai[]; chuong: Bai[]; canDangNhap: boolean }>
+  goi: Record<string, { phan: Bai[]; chuong: Bai[]; soChuong: number; canDangNhap: boolean }>
 }
 
 const cache = new WeakMap<QuartzPluginData[], DuLieu>()
@@ -129,6 +129,8 @@ export function duLieu(allFiles: QuartzPluginData[]): DuLieu {
     data.goi[g.slug] = {
       phan: trong.filter((f) => /^[^/]+\/index$/.test(f.slug.slice(goc.length))),
       chuong: trong.filter((f) => !f.slug.endsWith("/index")),
+      // chỉ đếm chương đánh số, không đếm bài nền (0A, 0B) và buổi thực hành
+      soChuong: trong.filter((f) => /\/chuong-\d+$/.test(f.slug)).length,
       canDangNhap: /cần đăng nhập/i.test(
         files.find((f) => f.slug === `kien-thuc/${g.slug}/index`)?.moTa ?? "",
       ),

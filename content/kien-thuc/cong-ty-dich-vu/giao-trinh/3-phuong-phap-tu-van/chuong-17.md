@@ -3,7 +3,7 @@ title: "17 · Cố vấn đáng tin và xung đột lợi ích"
 description: "Công thức niềm tin, cách nói điều khách không muốn nghe, và luật cho người vừa khuyên vừa bán"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "17"
 ---
 

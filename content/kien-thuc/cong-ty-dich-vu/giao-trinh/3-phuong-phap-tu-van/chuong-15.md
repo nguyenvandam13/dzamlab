@@ -3,7 +3,7 @@ title: "15 · Thiết kế dịch vụ và danh mục"
 description: "Bản vẽ dịch vụ, một trang mô tả, cổng duyệt dịch vụ mới, và khi nào nên bỏ"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "15"
 ---
 

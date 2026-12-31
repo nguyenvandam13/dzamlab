@@ -3,7 +3,7 @@ title: "03 · Đòn bẩy chuyên môn và hình tháp nhân sự"
 description: "Bao nhiêu người trẻ trên một chuyên gia, và vì sao tháp buộc công ty phải lớn"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "03"
 ---
 

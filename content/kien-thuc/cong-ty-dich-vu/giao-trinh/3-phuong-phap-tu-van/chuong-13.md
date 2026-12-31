@@ -3,7 +3,7 @@ title: "13 · Đặt đúng vấn đề: MECE, cây vấn đề, giả thuyết"
 description: "Từ một câu than của khách tới ba việc cần kiểm, trong một buổi"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "13"
 ---
 

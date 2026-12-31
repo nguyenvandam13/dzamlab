@@ -12,6 +12,7 @@ Thiết kế tổ chức, ma trận, quyền quyết định, điều phối ngu
 - [10 · PMO và điều phối nguồn lực](/kien-thuc/cong-ty-dich-vu/giao-trinh/2-to-chuc/chuong-10)
 - [11 · Con đường nghề nghiệp, đánh giá và giữ người](/kien-thuc/cong-ty-dich-vu/giao-trinh/2-to-chuc/chuong-11)
 - [12 · Lương thưởng và chia thành quả](/kien-thuc/cong-ty-dich-vu/giao-trinh/2-to-chuc/chuong-12)
+- [Thực hành 2 · Xếp người, xếp quyền cho dự án Bình An](/kien-thuc/cong-ty-dich-vu/giao-trinh/2-to-chuc/thuc-hanh-2)
 
 Nội dung từng chương cần đăng nhập email.
 

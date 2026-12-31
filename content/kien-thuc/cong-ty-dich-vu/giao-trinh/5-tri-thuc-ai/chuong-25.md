@@ -3,7 +3,7 @@ title: "25 · AI trong dịch vụ"
 description: "Giao việc nào, giữ việc nào, ai ký; và cách tính xem có lợi thật không"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "25"
 ---
 

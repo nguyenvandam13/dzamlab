@@ -76,6 +76,7 @@ npx quartz build
 ```
 
 - Bộ chuyển đổi tự đổi link giữa các khóa (bản gốc trỏ theo thư mục OneDrive) sang đường dẫn trên site, và sửa các câu nói về bản để trên máy (bảng `TEXT_FIX`).
+- Trang có tên không phải số thuần (`ch0A`, `chT1`…) khai báo trong bảng `TRANG_RIENG`.
 - Chương không đổi thì file mã hóa giữ nguyên, nên PR chỉ hiện các chương đã sửa.
 - Thêm khóa học mới: tạo khóa 32 byte (base64) và thêm một dòng vào `giao_trinh_khoa`; khai báo trong `KHOA`, `CUOI`, `FOLDER` của `build_site.py`; thêm đường dẫn vào `GOI` trong `quartz/static/goi-kien-thuc.js`; viết `index.md` của gói; làm thêm phần menu và trang chủ (dòng `GOI` trong `site.ts`, hình, màu thẻ) như ở mục "Cấu trúc một gói".
 - Không sửa tay các file trong `giao-trinh/`; lần chuyển đổi sau sẽ ghi đè.

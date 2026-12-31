@@ -3,7 +3,7 @@ title: "09 · Quyền quyết định và quản trị nhiều pháp nhân"
 description: "Ai quyết, ai góp ý, ai làm; hội đồng khối dịch vụ; ranh giới giữa công ty nhập khẩu và công ty thương mại"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "09"
 ---
 

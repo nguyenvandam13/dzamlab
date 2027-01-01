@@ -392,9 +392,11 @@ body:has(.page:is([data-frame="home"], [data-frame="hub"])) .readermode {
   }
 }
 
+.the-bpm,
 .the-diem-tin {
   --the: var(--dz-cam);
 }
+.the-tu-van-quan-ly,
 .the-phan-tich {
   --the: var(--dz-hong);
 }
@@ -402,12 +404,14 @@ body:has(.page:is([data-frame="home"], [data-frame="hub"])) .readermode {
 .the-phap-ly {
   --the: var(--dz-xanh-la);
 }
+.the-private-equity,
 .the-tin-sinh {
   --the: var(--dz-tim);
 }
 .the-ke-toan-quan-tri {
   --the: var(--dz-ngoc);
 }
+.the-tai-chinh-doanh-nghiep,
 .the-cost-of-quality,
 .the-kien-thuc {
   --the: var(--dz-lam);

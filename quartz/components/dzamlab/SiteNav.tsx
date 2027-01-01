@@ -23,7 +23,7 @@ export function SiteNav({
       con: GOI.map((g) => ({
         href: `/kien-thuc/${g.slug}/`,
         ten: g.ten,
-        phu: `${data.goi[g.slug].chuong.length} chương`,
+        phu: `${data.goi[g.slug].soChuong} chương`,
       })),
     },
     {

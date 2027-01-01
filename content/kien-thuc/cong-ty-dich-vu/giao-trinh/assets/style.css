@@ -131,6 +131,11 @@
 .gt-kh{max-width:none;padding:0}
 .gt-kh .fig,.gt-kh .learn,.gt-kh .callout,.gt-kh .formula,.gt-kh tr{break-inside:avoid}
 .gt-kh h2,.gt-kh h3{break-after:avoid}}
+.gt-kh .kythuat{--k:#33658a}
+.gt-kh .hoi{--k:#6b5b95}
+.gt-kh .sai{--k:#b4364a}
+.gt-kh .tomtat{--k:#2f6f4e}
+.gt-kh .tung{--k:#0f766e}
 /* Phần thêm cho site: Quartz đặt màu chữ theo giao diện sáng/tối, khung giáo trình luôn giữ nền sáng. */
 .gt-kh{box-sizing:border-box;max-width:none;margin:0 0 24px;padding:18px 22px 28px;background:var(--bg);color:var(--ink);font:16.5px/1.68 "IBM Plex Sans",system-ui,"Segoe UI",sans-serif;border-radius:10px;color-scheme:light}
 .gt-kh p,.gt-kh li,.gt-kh td,.gt-kh th,.gt-kh h2,.gt-kh h3,.gt-kh ul,.gt-kh ol,.gt-kh details{color:var(--ink)}

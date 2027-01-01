@@ -3,7 +3,7 @@ title: "08 · Ma trận và nhóm chuyên môn"
 description: "Một người, hai trục: tay nghề và khách hàng; cách làm cho 22 người mà không loạn"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "08"
 ---
 

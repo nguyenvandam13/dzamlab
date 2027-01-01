@@ -3,7 +3,7 @@ title: "20 · Chi phí phục vụ và lợi nhuận theo khách hàng"
 description: "Hai khách cùng doanh thu, một lãi một lỗ; và nói gì với khách đang lỗ"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "20"
 ---
 

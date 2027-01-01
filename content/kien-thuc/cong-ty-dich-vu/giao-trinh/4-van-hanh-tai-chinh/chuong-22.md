@@ -3,7 +3,7 @@ title: "22 · Bảng chỉ số và chất lượng dịch vụ"
 description: "Mười con số, một trang, và ba câu hỏi cho khách"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "22"
 ---
 

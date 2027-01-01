@@ -12,6 +12,7 @@ Ba loại việc, đòn bẩy chuyên môn, công thức lợi nhuận, định 
 - [04 · Công thức lợi nhuận: biên, giá giờ, hiệu suất, đòn bẩy](/kien-thuc/cong-ty-dich-vu/giao-trinh/1-kinh-te-hoc/chuong-04)
 - [05 · Định giá dịch vụ](/kien-thuc/cong-ty-dich-vu/giao-trinh/1-kinh-te-hoc/chuong-05)
 - [06 · Đọc mô hình Deloitte, BCG và các hãng xét nghiệm](/kien-thuc/cong-ty-dich-vu/giao-trinh/1-kinh-te-hoc/chuong-06)
+- [Thực hành 1 · Từ cuộc gọi tới con số: có nên nhận việc này không?](/kien-thuc/cong-ty-dich-vu/giao-trinh/1-kinh-te-hoc/thuc-hanh-1)
 
 Nội dung từng chương cần đăng nhập email.
 

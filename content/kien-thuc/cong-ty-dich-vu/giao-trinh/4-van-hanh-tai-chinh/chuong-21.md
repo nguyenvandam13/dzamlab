@@ -3,7 +3,7 @@ title: "21 · Phí dịch vụ nội bộ giữa các công ty trong nhóm"
 description: "Trung tâm chi phí hay thu phí; ba cách đặt giá; và giấy tờ cần có"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "21"
 ---
 

@@ -3,7 +3,7 @@ title: "24 · Học viện: đào tạo và chứng nhận người làm"
 description: "Dạy người của mình, dạy người của khách, và chứng nhận phải có thể trượt"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "24"
 ---
 

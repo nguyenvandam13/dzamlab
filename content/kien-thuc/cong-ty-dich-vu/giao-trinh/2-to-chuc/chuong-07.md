@@ -3,7 +3,7 @@ title: "07 · Star Model: năm góc của thiết kế tổ chức"
 description: "Vì sao vẽ lại sơ đồ mà mọi thứ vẫn như cũ"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "07"
 ---
 

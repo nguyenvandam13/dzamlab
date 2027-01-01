@@ -3,7 +3,7 @@ title: "Quản trị công ty dịch vụ chuyên nghiệp"
 description: "Giáo trình tự học quản trị công ty dịch vụ chuyên nghiệp cho khối dịch vụ của công ty nhập khẩu, phân phối thiết bị xét nghiệm: kinh tế học dịch vụ, tổ chức, tư vấn, vận hành, tài sản tri thức và AI (cần đăng nhập)."
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 ---
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -14,6 +14,7 @@ cap-nhat: 2026-12-30
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script src="/kien-thuc/cong-ty-dich-vu/giao-trinh/assets/khoa.js"></script>
 
+- [Phần nền · Dành cho người kỹ thuật](/kien-thuc/cong-ty-dich-vu/giao-trinh/0-phan-nen/)
 - [Phần I · Kinh tế học của dịch vụ](/kien-thuc/cong-ty-dich-vu/giao-trinh/1-kinh-te-hoc/)
 - [Phần II · Tổ chức và quản trị](/kien-thuc/cong-ty-dich-vu/giao-trinh/2-to-chuc/)
 - [Phần III · Phương pháp tư vấn](/kien-thuc/cong-ty-dich-vu/giao-trinh/3-phuong-phap-tu-van/)

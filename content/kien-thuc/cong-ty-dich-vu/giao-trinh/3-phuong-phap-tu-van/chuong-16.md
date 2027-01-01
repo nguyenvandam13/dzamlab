@@ -3,7 +3,7 @@ title: "16 · Đề xuất, phạm vi và hợp đồng dịch vụ"
 description: "Viết đề xuất ba trang, giữ phạm vi mà không mất lòng, nghiệm thu bằng tiêu chí"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "16"
 ---
 

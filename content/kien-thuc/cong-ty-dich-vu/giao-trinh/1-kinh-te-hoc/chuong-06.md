@@ -3,7 +3,7 @@ title: "06 · Đọc mô hình Deloitte, BCG và các hãng xét nghiệm"
 description: "Số công bố, điều nên học, điều không nên chép"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "06"
 ---
 

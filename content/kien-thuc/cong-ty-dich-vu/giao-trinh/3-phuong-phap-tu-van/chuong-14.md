@@ -3,7 +3,7 @@ title: "14 · Khách thuê dịch vụ của ta để làm việc gì"
 description: "Jobs to Be Done, bốn lực kéo đẩy, và phỏng vấn khách mà không hỏi “anh chị cần gì”"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "14"
 ---
 

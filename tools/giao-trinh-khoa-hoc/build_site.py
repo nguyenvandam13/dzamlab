@@ -20,7 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SB_URL = "https://wvghavdszqdmaafsbmia.supabase.co"
 SB_KEY = "sb_publishable_mv6eOpmhEliAEW1RkoYXiA_YZOAT-Jc"
 
-# Sáu phần của mỗi khóa: (thư mục, mô tả). Tên phần và số chương lấy từ data.js; thứ tự phải khớp.
+# Các phần của mỗi khóa: (thư mục, mô tả). Tên phần và số chương lấy từ data.js; thứ tự phải khớp.
 KHOA = {
     "ke-toan-quan-tri": {
         "desc": "Giáo trình tự học kế toán quản trị cho công ty nhập khẩu, thương mại thiết bị xét nghiệm: giá vốn, máy đặt, định giá và dự thầu, đưa dòng hàng mới ra thị trường, dự toán và kiểm soát (cần đăng nhập).",
@@ -58,6 +58,7 @@ KHOA = {
     "cong-ty-dich-vu": {
         "desc": "Giáo trình tự học quản trị công ty dịch vụ chuyên nghiệp cho khối dịch vụ của công ty nhập khẩu, phân phối thiết bị xét nghiệm: kinh tế học dịch vụ, tổ chức, tư vấn, vận hành, tài sản tri thức và AI (cần đăng nhập).",
         "parts": [
+            ("0-phan-nen", "Tiền và tổ chức, giải thích từ đầu cho người làm kỹ thuật. Bỏ qua được nếu đã quen báo cáo tài chính và quy trình."),
             ("1-kinh-te-hoc", "Ba loại việc, đòn bẩy chuyên môn, công thức lợi nhuận, định giá dịch vụ, mô hình Deloitte và BCG."),
             ("2-to-chuc", "Thiết kế tổ chức, ma trận, quyền quyết định, điều phối nguồn lực, con đường nghề nghiệp, lương thưởng."),
             ("3-phuong-phap-tu-van", "Đặt đúng vấn đề, hiểu khách cần gì, thiết kế dịch vụ, viết đề xuất và phạm vi, xung đột lợi ích."),
@@ -67,12 +68,23 @@ KHOA = {
         ],
     },
 }
-# Số chương cuối của từng phần, dùng để đổi link sang chương của khóa khác mà không cần bản gốc khóa đó.
+# Số chương cuối của từng phần (0: phần không có chương đánh số), dùng để đổi link sang chương của khóa khác mà không cần bản gốc khóa đó.
 CUOI = {
     "ke-toan-quan-tri": (4, 11, 17, 20, 25, 29),
     "cost-of-quality": (5, 12, 17, 20, 25, 29),
     "kiem-soat-noi-bo": (5, 9, 13, 20, 25, 29),
-    "cong-ty-dich-vu": (6, 12, 17, 22, 25, 29),
+    "cong-ty-dich-vu": (0, 6, 12, 17, 22, 25, 29),
+}
+# Trang có tên không phải số thuần: (khóa, trang) -> (đường dẫn trong giao-trinh/, số ghi trên tiêu đề)
+TRANG_RIENG = {
+    ("cong-ty-dich-vu", "ch0A"): ("0-phan-nen/chuong-0a", "0A"),
+    ("cong-ty-dich-vu", "ch0B"): ("0-phan-nen/chuong-0b", "0B"),
+    ("cong-ty-dich-vu", "chT1"): ("1-kinh-te-hoc/thuc-hanh-1", "Thực hành 1"),
+    ("cong-ty-dich-vu", "chT2"): ("2-to-chuc/thuc-hanh-2", "Thực hành 2"),
+    ("cong-ty-dich-vu", "chT3"): ("3-phuong-phap-tu-van/thuc-hanh-3", "Thực hành 3"),
+    ("cong-ty-dich-vu", "chT4"): ("4-van-hanh-tai-chinh/thuc-hanh-4", "Thực hành 4"),
+    ("cong-ty-dich-vu", "chT5"): ("5-tri-thuc-ai/thuc-hanh-5", "Thực hành 5"),
+    ("cong-ty-dich-vu", "chT6"): ("6-chien-luoc/thuc-hanh-6", "Thực hành 6"),
 }
 # Thư mục trên OneDrive -> khóa học
 FOLDER = {"GiaoTrinh-KeToanQuanTri": "ke-toan-quan-tri", "GiaoTrinh-CostOfQuality": "cost-of-quality", "GiaoTrinh-KiemSoatNoiBo": "kiem-soat-noi-bo",
@@ -109,9 +121,11 @@ def base(goi):
 
 
 def url(goi, page):
-    """'index' hoặc 'chNN' -> đường dẫn trên site."""
+    """'index', 'chNN' hoặc trang trong TRANG_RIENG -> đường dẫn trên site."""
     if page == "index":
         return base(goi) + "/"
+    if (goi, page) in TRANG_RIENG:
+        return f"{base(goi)}/{TRANG_RIENG[goi, page][0]}"
     n = int(page[2:])
     k = next(i for i, c in enumerate(CUOI[goi]) if n <= c)
     return f"{base(goi)}/{KHOA[goi]['parts'][k][0]}/chuong-{n:02d}"
@@ -120,7 +134,7 @@ def url(goi, page):
 def fix_links(goi, h, files):
     def one(m):
         href = m[1]
-        x = re.fullmatch(r"(?:\.\./\.\./[^/]+/([^/]+)/)?(index|ch\d\d)\.html(#.*)?", href)
+        x = re.fullmatch(r"(?:\.\./\.\./[^/]+/([^/]+)/)?(index|ch\w\w)\.html(#.*)?", href)
         if x:
             return f'href="{url(FOLDER[x[1]] if x[1] else goi, x[2])}{x[3] or ""}"'
         if href in files:
@@ -153,7 +167,7 @@ def stub(goi, page, title, desc, chuong=None, cuoi=""):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="{b}/assets/style.css">
 
-<div class="gt-kh"><div id="gt-tim"></div><div id="gt-noidung" data-page="{page}"><p class="gt-note">Nội dung giáo trình chỉ dành cho người được cấp quyền. Đang kiểm tra đăng nhập…</p><noscript><p class="gt-note">Cần bật JavaScript để đăng nhập và xem nội dung.</p></noscript></div></div>
+<div class="gt-kh"><div id="gt-tim"></div><div id="gt-noidung" data-page="{page.lower()}"><p class="gt-note">Nội dung giáo trình chỉ dành cho người được cấp quyền. Đang kiểm tra đăng nhập…</p><noscript><p class="gt-note">Cần bật JavaScript để đăng nhập và xem nội dung.</p></noscript></div></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script src="{b}/assets/khoa.js"></script>
@@ -279,7 +293,7 @@ def main():
         if c["n"]:
             parts.setdefault(c["p"], []).append(c)
     assert len(parts) == len(cfg["parts"])
-    assert tuple(int(cs[-1]["n"]) for cs in parts.values()) == CUOI[goi], "số chương của phần đã đổi, sửa bảng CUOI"
+    assert tuple(max([int(c["n"]) for c in cs if c["n"].isdigit()], default=0) for cs in parts.values()) == CUOI[goi], "số chương của phần đã đổi, sửa bảng CUOI"
 
     fixes = [x for x in TEXT_FIX if x[0] == goi]
 
@@ -290,7 +304,7 @@ def main():
                 assert h.count(a) == 1, ("TEXT_FIX không khớp", page, a)
                 h = h.replace(a, z)
         assert "OneDrive" not in h, page
-        enc(page, fix_links(goi, h, files))
+        enc(page.lower(), fix_links(goi, h, files))  # Quartz đổi tên file sang chữ thường khi xuất
         return t
 
     ten = body("index")
@@ -300,13 +314,16 @@ def main():
         muc = []
         for c in cs:
             page = "ch" + c["n"]
-            title = f'{c["n"]} · {body(page)}'
+            so = TRANG_RIENG.get((goi, page), ("", c["n"]))[1]
+            title = f'{so} · {body(page)}'
             desc = c["d"]
             if (goi, c["n"]) in MO_TA_CONG_KHAI:
                 a, z = MO_TA_CONG_KHAI[goi, c["n"]]
                 assert a in desc, ("MO_TA_CONG_KHAI không khớp", desc)
                 desc = desc.replace(a, z)
-            write(f"{slug}/chuong-{c['n']}.md", stub(goi, page, title, desc, c["n"]))
+            rel = url(goi, page).removeprefix(b + "/")
+            assert rel.startswith(slug + "/"), ("trang nằm sai phần", page, rel)
+            write(rel + ".md", stub(goi, page, title, desc, c["n"]))
             muc.append(f"- [{title}]({url(goi, page)})")
         write(f"{slug}/index.md", "\n".join(["---", f"title: {yq(pt)}", f"description: {yq(pdesc)}", f"tags: [{goi}, giao-trinh-{goi}]", "---", "", pdesc, "", *muc, "",
                                              "Nội dung từng chương cần đăng nhập email.", "", f"[← Về trang giáo trình]({b}/)", ""]))

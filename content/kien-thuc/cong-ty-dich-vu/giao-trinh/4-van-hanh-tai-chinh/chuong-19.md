@@ -3,7 +3,7 @@ title: "19 · Quản lý dự án giá cố định"
 description: "Giờ kế hoạch, giờ làm ra, giờ đã dùng; biết lỗ từ giữa đường thay vì cuối đường"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "19"
 ---
 

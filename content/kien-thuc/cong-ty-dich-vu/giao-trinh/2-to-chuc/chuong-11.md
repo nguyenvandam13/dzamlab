@@ -3,7 +3,7 @@ title: "11 · Con đường nghề nghiệp, đánh giá và giữ người"
 description: "Bậc nghề rõ, phản hồi sau mỗi dự án, và tính bằng tiền khi một người giỏi ra đi"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "11"
 ---
 

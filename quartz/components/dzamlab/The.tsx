@@ -22,7 +22,7 @@ export function LoiVaoGoi({ slug, allFiles }: { slug: string; allFiles: QuartzPl
     <>
       {chuong[0] && (
         <a class="dz-nut" href={chuong[0].href}>
-          Đọc từ chương 01
+          Đọc từ chương {chuong[0].tieuDe.split(" · ")[0]}
         </a>
       )}
       <ul class="dz-chip" aria-label="Các phần">
@@ -37,12 +37,12 @@ export function LoiVaoGoi({ slug, allFiles }: { slug: string; allFiles: QuartzPl
 }
 
 export function TheGoi({ goi, allFiles }: { goi: Goi; allFiles: QuartzPluginData[] }) {
-  const { chuong, canDangNhap } = duLieu(allFiles).goi[goi.slug]
+  const { soChuong, canDangNhap } = duLieu(allFiles).goi[goi.slug]
   return (
     <section class={`dz-the the-${goi.slug}`}>
       <div class="dz-the-chu">
         <p class="dz-nhan">
-          {chuong.length} chương{canDangNhap ? " · cần đăng nhập" : ""}
+          {soChuong} chương{canDangNhap ? " · cần đăng nhập" : ""}
         </p>
         <h3>
           <a href={`/kien-thuc/${goi.slug}/`}>{goi.ten}</a>

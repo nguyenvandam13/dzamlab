@@ -3,7 +3,7 @@ title: "23 · Biến kinh nghiệm thành tài sản"
 description: "Từ đầu một người sang phương pháp, mẫu, khóa học, phần mềm; và biết khi nào không nên viết"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "23"
 ---
 

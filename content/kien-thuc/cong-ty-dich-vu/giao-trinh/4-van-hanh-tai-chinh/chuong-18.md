@@ -3,7 +3,7 @@ title: "18 · Cam kết dịch vụ, công suất và hàng đợi"
 description: "Vì sao bận 85% là quá bận, và vì sao hai người biết chung tốt hơn hai người biết riêng"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "18"
 ---
 

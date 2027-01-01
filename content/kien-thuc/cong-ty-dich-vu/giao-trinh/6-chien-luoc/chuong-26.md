@@ -3,7 +3,7 @@ title: "26 · Chiến lược dịch vụ cho phòng xét nghiệm và bệnh vi
 description: "Chọn sân, chọn cách thắng, và đi từ việc nhỏ tới quan hệ nhiều năm"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "26"
 ---
 

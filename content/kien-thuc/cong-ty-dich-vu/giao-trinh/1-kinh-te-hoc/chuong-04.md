@@ -3,7 +3,7 @@ title: "04 · Công thức lợi nhuận: biên, giá giờ, hiệu suất, đò
 description: "Bốn cần gạt, cần nào gạt được ngay, cần nào gạt sai thì gãy"
 tags: [cong-ty-dich-vu, giao-trinh-cong-ty-dich-vu]
 trang-thai: 🌳 hoàn thiện
-cap-nhat: 2026-12-30
+cap-nhat: 2026-12-31
 chuong: "04"
 ---
 

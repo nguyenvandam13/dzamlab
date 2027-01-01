@@ -43,6 +43,26 @@ export const GOI: Goi[] = [
     ten: "Quản trị công ty dịch vụ",
     moTa: "Cách Deloitte, BCG vận hành, áp dụng cho khối dịch vụ thiết bị xét nghiệm.",
   },
+  {
+    slug: "bpm",
+    ten: "Quản trị quy trình (BPM)",
+    moTa: "Nhìn thấy, đo và sửa đường đi của một đơn hàng, một máy hỏng.",
+  },
+  {
+    slug: "tu-van-quan-ly",
+    ten: "Tư vấn quản lý",
+    moTa: "Từ một yêu cầu mơ hồ tới khuyến nghị mà giám đốc dám ký.",
+  },
+  {
+    slug: "tai-chinh-doanh-nghiep",
+    ten: "Tài chính doanh nghiệp",
+    moTa: "Đủ tiền không, tiền đổ vào đâu, và công ty đáng giá bao nhiêu.",
+  },
+  {
+    slug: "private-equity",
+    ten: "Private Equity",
+    moTa: "Một quỹ muốn mua công ty: đi cùng họ từ cuộc gọi đầu tới ngày bán lại.",
+  },
 ]
 
 /** Các trang mục có ảnh đầu trang: slug → tên tệp hình trong quartz/static/hinh/. */
@@ -129,8 +149,8 @@ export function duLieu(allFiles: QuartzPluginData[]): DuLieu {
     data.goi[g.slug] = {
       phan: trong.filter((f) => /^[^/]+\/index$/.test(f.slug.slice(goc.length))),
       chuong: trong.filter((f) => !f.slug.endsWith("/index")),
-      // chỉ đếm chương đánh số, không đếm bài nền (0A, 0B) và buổi thực hành
-      soChuong: trong.filter((f) => /\/chuong-\d+$/.test(f.slug)).length,
+      // đếm cả chương có chữ (Flow: 08A–08D), không đếm bài nền (0A, 0B) và buổi thực hành
+      soChuong: trong.filter((f) => /\/chuong-(?!0[ab]$)\d+[a-z]?$/.test(f.slug)).length,
       canDangNhap: /cần đăng nhập/i.test(
         files.find((f) => f.slug === `kien-thuc/${g.slug}/index`)?.moTa ?? "",
       ),

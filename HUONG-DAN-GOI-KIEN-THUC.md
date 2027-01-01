@@ -65,9 +65,9 @@ npx quartz build
 
 ### Các khóa học quản lý (nội dung cần đăng nhập)
 
-Bốn giáo trình `ke-toan-quan-tri`, `cost-of-quality`, `kiem-soat-noi-bo`, `cong-ty-dich-vu` đăng cùng cách với giáo trình Tin sinh: nội dung mã hóa trong `giao-trinh/assets/nd/`, khóa giải mã ở bảng Supabase `giao_trinh_khoa` (mỗi khóa học một dòng, cột `goi` là tên ở trên), người xem là email trong `nguoi_duyet`. File Excel đi kèm cũng được mã hóa và giải mã khi bấm tải.
+Tám giáo trình `ke-toan-quan-tri`, `cost-of-quality`, `kiem-soat-noi-bo`, `cong-ty-dich-vu`, `bpm`, `tu-van-quan-ly`, `tai-chinh-doanh-nghiep`, `private-equity` đăng cùng cách với giáo trình Tin sinh: nội dung mã hóa trong `giao-trinh/assets/nd/`, khóa giải mã ở bảng Supabase `giao_trinh_khoa` (mỗi khóa học một dòng, cột `goi` là tên ở trên), người xem là email trong `nguoi_duyet`. File Excel đi kèm cũng được mã hóa và giải mã khi bấm tải.
 
-Bản gốc nằm trên OneDrive, cạnh giáo trình Flow và Tin sinh: `3. KE TOAN QUAN TRI/GiaoTrinh-KeToanQuanTri`, `4. COST OF QUALITY/GiaoTrinh-CostOfQuality`, `5. KIEM SOAT NOI BO/GiaoTrinh-KiemSoatNoiBo`, `6. QUAN TRI CONG TY DICH VU/GiaoTrinh-CongTyDichVu`. Khi bản gốc thay đổi, lấy khóa từ Supabase ra một file tạm ngoài repo rồi chạy:
+Bản gốc nằm trên OneDrive, cạnh giáo trình Flow và Tin sinh: `3. KE TOAN QUAN TRI/GiaoTrinh-KeToanQuanTri`, `4. COST OF QUALITY/GiaoTrinh-CostOfQuality`, `5. KIEM SOAT NOI BO/GiaoTrinh-KiemSoatNoiBo`, `6. QUAN TRI CONG TY DICH VU/GiaoTrinh-CongTyDichVu`, `7. QUAN TRI QUY TRINH BPM/GiaoTrinh-BPM`, `8. TU VAN QUAN LY/GiaoTrinh-TuVanQuanLy`, `9. TAI CHINH DOANH NGHIEP/GiaoTrinh-TaiChinhDoanhNghiep`, `10. PRIVATE EQUITY/GiaoTrinh-PrivateEquity`. Khi bản gốc thay đổi, lấy khóa từ Supabase ra một file tạm ngoài repo rồi chạy:
 
 ```bash
 pip install cryptography beautifulsoup4 lxml
@@ -76,7 +76,7 @@ npx quartz build
 ```
 
 - Bộ chuyển đổi tự đổi link giữa các khóa (bản gốc trỏ theo thư mục OneDrive) sang đường dẫn trên site, và sửa các câu nói về bản để trên máy (bảng `TEXT_FIX`).
-- Trang có tên không phải số thuần (`ch0A`, `chT1`…) khai báo trong bảng `TRANG_RIENG`.
+- Trang có tên không phải số thuần (`ch0A`, `chT1`…) khai báo trong bảng `THUC_HANH` (bảng `TRANG_RIENG` sinh ra từ đó).
 - Chương không đổi thì file mã hóa giữ nguyên, nên PR chỉ hiện các chương đã sửa.
 - Thêm khóa học mới: tạo khóa 32 byte (base64) và thêm một dòng vào `giao_trinh_khoa`; khai báo trong `KHOA`, `CUOI`, `FOLDER` của `build_site.py`; thêm đường dẫn vào `GOI` trong `quartz/static/goi-kien-thuc.js`; viết `index.md` của gói; làm thêm phần menu và trang chủ (dòng `GOI` trong `site.ts`, hình, màu thẻ) như ở mục "Cấu trúc một gói".
 - Không sửa tay các file trong `giao-trinh/`; lần chuyển đổi sau sẽ ghi đè.

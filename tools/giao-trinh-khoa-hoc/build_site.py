@@ -8,7 +8,8 @@ chỉ người có email trong bảng nguoi_duyet đọc được (RLS).
 Cách dùng (khóa không bao giờ ghi vào repo):
   pip install cryptography beautifulsoup4 lxml
   GT_KEY_FILE=<file khóa> python3 tools/giao-trinh-khoa-hoc/build_site.py <khóa học> <thư mục GiaoTrinh-...> .
-<khóa học> là một trong: ke-toan-quan-tri, cost-of-quality, kiem-soat-noi-bo, cong-ty-dich-vu.
+<khóa học> là một trong: ke-toan-quan-tri, cost-of-quality, kiem-soat-noi-bo, cong-ty-dich-vu,
+bpm, tu-van-quan-ly, tai-chinh-doanh-nghiep, private-equity.
 Chạy lại khi bản gốc thay đổi: thư mục giao-trinh/ của khóa được ghi đè. Không sửa tay các file sinh ra.
 """
 import base64, datetime, glob, json, os, re, shutil, sys
@@ -67,6 +68,55 @@ KHOA = {
             ("6-chien-luoc", "Chiến lược dịch vụ, dự án cuối khóa, tra cứu và ngân hàng câu hỏi."),
         ],
     },
+    "bpm": {
+        "desc": "Giáo trình tự học quản trị quy trình (BPM) cho công ty nhập khẩu, phân phối thiết bị y tế: vẽ, đo, tìm nguyên nhân, thiết kế lại và giữ một quy trình (cần đăng nhập).",
+        "parts": [
+            ("0-phan-nen", "Đọc một quy trình bằng mắt người phòng xét nghiệm và bốn con số để đo nó."),
+            ("1-nen-tang", "BPM là gì, bản đồ quy trình, chọn việc làm trước, chủ quy trình qua hai công ty."),
+            ("2-nhin-thay-quy-trinh", "Tìm ra quy trình đang thật sự chạy, vẽ bằng BPMN, bảng quyết định, SOP và biểu mẫu."),
+            ("3-do-va-phan-tich", "Thời gian chờ, nút cổ chai, chi phí, tìm nguyên nhân, khai phá quy trình, bảng đo."),
+            ("4-thiet-ke-lai", "Các cách sửa quy trình, chốt kiểm soát, tự động hóa và AI, chọn phần mềm, hồ sơ đầu tư, đưa vào chạy thật."),
+            ("5-nam-quy-trinh", "Đơn hàng tới tiền, dự báo tới kho, sửa máy, lắp đặt và nghiệm thu, khiếu nại và thu hồi."),
+            ("6-lam-lau-dai", "Chương trình nhiều năm, bốn ca thật, dự án cuối khóa, tra cứu và ngân hàng câu hỏi."),
+        ],
+    },
+    "tu-van-quan-ly": {
+        "desc": "Giáo trình tự học tư vấn quản lý cho người chuyên kỹ thuật ở công ty nhập khẩu, phân phối thiết bị y tế: đặt câu hỏi, chẻ vấn đề, tìm bằng chứng, khuyến nghị và triển khai (cần đăng nhập).",
+        "parts": [
+            ("0-phan-nen", "Cách nghĩ của nghề tư vấn qua việc sửa máy, và bốn phép tính tiền dùng mỗi ngày."),
+            ("1-nghe-va-hop-dong", "Nhà tư vấn bán gì, xung đột lợi ích, buổi gặp đầu, viết câu hỏi, đề xuất và hợp đồng."),
+            ("2-che-van-de", "Cây vấn đề, giả thuyết, khung phân tích, kế hoạch phân tích, ước lượng khi chưa có số."),
+            ("3-tim-bang-chung", "Xin dữ liệu, phỏng vấn, quan sát và khảo sát, phân tích, mô hình tài chính, dùng AI."),
+            ("4-khuyen-nghi", "Tổng hợp, kim tự tháp, slide và biểu đồ, chọn phương án, trình bày trước lãnh đạo."),
+            ("5-lam-cho-xay-ra", "Quản lý dự án, các bên liên quan, tình huống khó, thử nhỏ và chuyển giao, đo kết quả."),
+            ("6-ca-day-du-hoc-tiep", "Hai ca đầy đủ, nhóm tư vấn nội bộ, tra cứu và ngân hàng câu hỏi."),
+        ],
+    },
+    "tai-chinh-doanh-nghiep": {
+        "desc": "Giáo trình tự học tài chính doanh nghiệp cho người chuyên kỹ thuật ở công ty nhập khẩu, phân phối thiết bị y tế: đọc báo cáo, dự báo tiền, giá của vốn, thẩm định và định giá (cần đăng nhập).",
+        "parts": [
+            ("0-phan-nen", "Công ty nhìn như một cỗ máy, và mười phép tính dùng cả khóa."),
+            ("1-doc-bao-cao", "Ba quyết định tài chính, ba báo cáo, chỉ số, cây sinh lời và chất lượng lợi nhuận."),
+            ("2-tien", "Vốn lưu động, dự báo tiền 13 tuần, vay ngân hàng và nguồn khác, tỷ giá, mô hình năm năm."),
+            ("3-gia-cua-von", "Giá của thời gian và rủi ro, chi phí vốn, thẩm định dự án, mức vay, cổ tức và góp vốn."),
+            ("4-dinh-gia", "Giá trị và giá, chiết khấu dòng tiền, so sánh, tiền vào túi chủ, khi tài chính xấu đi."),
+            ("5-dung-o-cong-ty", "Nói chuyện với giám đốc tài chính, chất lượng và kỹ thuật chạm tài chính ở đâu, khung thuế và pháp lý."),
+            ("6-hoc-tiep-tra-cuu", "Đối chiếu với các chương trình lớn, từ điển, lịch học và ngân hàng câu hỏi."),
+        ],
+    },
+    "private-equity": {
+        "desc": "Giáo trình tự học về quỹ mua công ty (private equity), nhìn từ một công ty nhập khẩu, phân phối thiết bị y tế: quỹ vận hành ra sao, thẩm tra, định giá, vay để mua, nâng giá trị và thoái vốn (cần đăng nhập).",
+        "parts": [
+            ("0-phan-nen", "Mua, sửa, bán lại: hình ảnh gần nhất của nghề quỹ, và mười phép tính phải biết."),
+            ("1-quy-hoat-dong", "Private equity là gì, người góp và người quản tiền, phí và chia lãi, đời quỹ, sân chơi ở Việt Nam."),
+            ("2-tim-hieu-cong-ty", "Luận điểm đầu tư, các bước của thương vụ, thẩm tra thương mại, tài chính, pháp lý và vận hành."),
+            ("3-dinh-gia-vay-mua", "Định giá đi ngược, LBO trên giấy, nguồn tiền, sức chịu nợ, mô hình đầy đủ, vay để mua ở Việt Nam."),
+            ("4-chot-giao-dich", "Cấu trúc giá, hợp đồng mua bán, quyền của quỹ, gói cổ phần cho ban điều hành."),
+            ("5-nang-gia-tri", "Một trăm ngày đầu, kế hoạch nâng giá trị, ba mỏ tiền, mua gộp, hội đồng và báo cáo tháng."),
+            ("6-thoai-von", "Các lối ra, chạy cuộc bán, và khi quỹ làm hại."),
+            ("7-dung-tra-cuu", "Khi công ty bạn được quỹ mua, học tiếp, từ điển và ngân hàng câu hỏi."),
+        ],
+    },
 }
 # Số chương cuối của từng phần (0: phần không có chương đánh số), dùng để đổi link sang chương của khóa khác mà không cần bản gốc khóa đó.
 CUOI = {
@@ -74,21 +124,27 @@ CUOI = {
     "cost-of-quality": (5, 12, 17, 20, 25, 29),
     "kiem-soat-noi-bo": (5, 9, 13, 20, 25, 29),
     "cong-ty-dich-vu": (0, 6, 12, 17, 22, 25, 29),
+    "bpm": (0, 4, 10, 16, 22, 27, 32),
+    "tu-van-quan-ly": (0, 5, 10, 16, 21, 26, 31),
+    "tai-chinh-doanh-nghiep": (0, 7, 14, 21, 28, 31, 34),
+    "private-equity": (0, 5, 10, 17, 21, 26, 29, 33),
+}
+# Khóa có phần nền (0A, 0B) và buổi thực hành: số phần chứa từng buổi T1, T2…
+THUC_HANH = {
+    "cong-ty-dich-vu": (1, 2, 3, 4, 5, 6),
+    "bpm": (1, 2, 3, 4, 5),
+    "tu-van-quan-ly": (1, 2, 3, 4, 5),
+    "tai-chinh-doanh-nghiep": (1, 2, 3, 4, 5),
+    "private-equity": (1, 2, 3, 4, 6),
 }
 # Trang có tên không phải số thuần: (khóa, trang) -> (đường dẫn trong giao-trinh/, số ghi trên tiêu đề)
-TRANG_RIENG = {
-    ("cong-ty-dich-vu", "ch0A"): ("0-phan-nen/chuong-0a", "0A"),
-    ("cong-ty-dich-vu", "ch0B"): ("0-phan-nen/chuong-0b", "0B"),
-    ("cong-ty-dich-vu", "chT1"): ("1-kinh-te-hoc/thuc-hanh-1", "Thực hành 1"),
-    ("cong-ty-dich-vu", "chT2"): ("2-to-chuc/thuc-hanh-2", "Thực hành 2"),
-    ("cong-ty-dich-vu", "chT3"): ("3-phuong-phap-tu-van/thuc-hanh-3", "Thực hành 3"),
-    ("cong-ty-dich-vu", "chT4"): ("4-van-hanh-tai-chinh/thuc-hanh-4", "Thực hành 4"),
-    ("cong-ty-dich-vu", "chT5"): ("5-tri-thuc-ai/thuc-hanh-5", "Thực hành 5"),
-    ("cong-ty-dich-vu", "chT6"): ("6-chien-luoc/thuc-hanh-6", "Thực hành 6"),
-}
+TRANG_RIENG = {(g, f"ch0{x}"): (f"0-phan-nen/chuong-0{x.lower()}", f"0{x}") for g in THUC_HANH for x in "AB"}
+TRANG_RIENG |= {(g, f"chT{i}"): (f"{KHOA[g]['parts'][k][0]}/thuc-hanh-{i}", f"Thực hành {i}")
+                for g, ks in THUC_HANH.items() for i, k in enumerate(ks, 1)}
 # Thư mục trên OneDrive -> khóa học
 FOLDER = {"GiaoTrinh-KeToanQuanTri": "ke-toan-quan-tri", "GiaoTrinh-CostOfQuality": "cost-of-quality", "GiaoTrinh-KiemSoatNoiBo": "kiem-soat-noi-bo",
-          "GiaoTrinh-CongTyDichVu": "cong-ty-dich-vu"}
+          "GiaoTrinh-CongTyDichVu": "cong-ty-dich-vu", "GiaoTrinh-BPM": "bpm", "GiaoTrinh-TuVanQuanLy": "tu-van-quan-ly",
+          "GiaoTrinh-TaiChinhDoanhNghiep": "tai-chinh-doanh-nghiep", "GiaoTrinh-PrivateEquity": "private-equity"}
 
 # Câu nói về bản để trên máy, đổi cho đúng khi đọc trên site: (khóa, trang, câu gốc, câu mới)
 TIM = "Mục lục các chương ở cây bên trái trang (trên điện thoại: nút menu). Ô tìm ở đầu mỗi chương (phím <code>/</code>)"
@@ -105,6 +161,14 @@ TEXT_FIX = [
     ("kiem-soat-noi-bo", "ch26", "cùng thư mục với giáo trình:", "bấm vào tên file để tải:"),
     ("cong-ty-dich-vu", "index", TIM_CU, TIM),
     ("cong-ty-dich-vu", "index", "nằm cùng thư mục:", "(bấm vào tên file để tải):"),
+    ("bpm", "index", TIM_CU, TIM),
+    ("bpm", "index", "</code> cùng thư mục ", "</code> (bấm vào tên file để tải) "),
+    ("tu-van-quan-ly", "index", TIM_CU, TIM),
+    ("tu-van-quan-ly", "index", "</code> cùng thư mục ", "</code> (bấm vào tên file để tải) "),
+    ("tai-chinh-doanh-nghiep", "index", TIM_CU, TIM),
+    ("tai-chinh-doanh-nghiep", "index", "</code> cùng thư mục ", "</code> (bấm vào tên file để tải) "),
+    ("private-equity", "index", TIM_CU, TIM),
+    ("private-equity", "index", "</code> cùng thư mục ", "</code> (bấm vào tên file để tải) "),
 ]
 # Mô tả chương hiện công khai: không gắn tên một doanh nghiệp đang bị điều tra, chưa có phán quyết. (khóa, chương): (câu gốc, câu mới)
 MO_TA_CONG_KHAI = {
@@ -288,10 +352,13 @@ def main():
         enc(f.lower(), open(os.path.join(src, f), "rb").read())
 
     # các phần, theo thứ tự trong data.js
-    parts = {}
+    # (gom theo thư mục: có khóa ghi buổi thực hành thành phần riêng trong data.js)
+    gom = {}
     for c in D["ch"]:
         if c["n"]:
-            parts.setdefault(c["p"], []).append(c)
+            gom.setdefault(url(goi, c["f"].removesuffix(".html")).split("/")[-2], []).append(c)
+    assert list(gom) == [x for x, _ in cfg["parts"]], ("thứ tự phần đã đổi", list(gom))
+    parts = {cs[0]["p"]: cs for cs in gom.values()}
     assert len(parts) == len(cfg["parts"])
     assert tuple(max([int(c["n"]) for c in cs if c["n"].isdigit()], default=0) for cs in parts.values()) == CUOI[goi], "số chương của phần đã đổi, sửa bảng CUOI"
 
@@ -315,7 +382,8 @@ def main():
         for c in cs:
             page = "ch" + c["n"]
             so = TRANG_RIENG.get((goi, page), ("", c["n"]))[1]
-            title = f'{so} · {body(page)}'
+            ten_trang = re.sub(r"^Buổi thực hành \d+: ", "", body(page))  # số buổi đã có ở đầu tiêu đề
+            title = f'{so} · {ten_trang[0].upper() + ten_trang[1:]}'
             desc = c["d"]
             if (goi, c["n"]) in MO_TA_CONG_KHAI:
                 a, z = MO_TA_CONG_KHAI[goi, c["n"]]

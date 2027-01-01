@@ -1,6 +1,6 @@
 ---
 title: "22 · Một trăm ngày đầu"
-description: "Ngày chốt xong, 140 người đi làm như mọi hôm và chờ xem ai bị đuổi"
+description: "Ngày chốt xong, 65 người đi làm như mọi hôm và chờ xem ai bị đuổi"
 tags: [private-equity, giao-trinh-private-equity]
 trang-thai: 🌳 hoàn thiện
 cap-nhat: 2027-01-01
